@@ -36,9 +36,8 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 .exp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(16px,2vw,30px);align-items:stretch;padding:0 10px 56px 0}
 .exp-cell{display:flex}
 .exp-cell-2{padding-top:36px}.exp-cell-3{padding-top:72px}.exp-cell-4{padding-top:106px}
-.exp-card{flex:1;display:flex;flex-direction:column;min-width:0;background:#fdfcfa;border:1px solid #17171714;border-radius:22px;padding:clamp(24px,2.3vw,34px) clamp(20px,2vw,30px) clamp(20px,1.8vw,26px);box-shadow:0 1px 0 #fff inset,0 22px 44px -30px #1717172e,0 4px 10px -6px #17171712;transform-origin:50% 100%;transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
-.exp-cell-2 .exp-card{transform:rotate(.6deg)}.exp-cell-3 .exp-card{transform:rotate(.9deg)}.exp-cell-4 .exp-card{transform:rotate(1.2deg)}
-.exp-card:hover{transform:translateY(-6px) rotate(0);box-shadow:0 1px 0 #fff inset,0 30px 54px -30px #17171740,0 6px 14px -8px #1717171a}
+.exp-card{flex:1;display:flex;flex-direction:column;min-width:0;background:#fdfcfa;border:1px solid #17171714;border-radius:22px;padding:clamp(24px,2.3vw,34px) clamp(20px,2vw,30px) clamp(20px,1.8vw,26px);box-shadow:none;transform:none;transition:border-color .3s}
+.exp-card:hover{border-color:#17171729}
 .exp-logo-wrap{height:clamp(40px,3.4vw,52px);display:flex;align-items:center}
 .exp-logo{height:100%;width:auto;max-width:78%;object-fit:contain;object-position:left center;mix-blend-mode:multiply}
 .exp-company{display:block;margin-top:clamp(22px,2.4vw,34px);color:#55524c;font:600 clamp(10px,.8vw,12px)/1.2 var(--display);letter-spacing:.12em;text-transform:uppercase}
@@ -48,9 +47,8 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 .exp-tags{list-style:none;margin:clamp(20px,2vw,30px) 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .exp-tag{display:inline-flex;align-items:center;gap:7px;padding:8px 13px 8px 11px;border-radius:999px;background:#f3f1ed;color:var(--ink);font-size:clamp(11px,.78vw,13px);line-height:1.1;white-space:nowrap}
 .exp-tag-icon{flex:none;width:14px;height:14px;color:#2d2b27}
-@media (max-width:1100px){.exp-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}.exp-cell-2,.exp-cell-4{padding-top:36px}.exp-cell-3{padding-top:0}.exp-cell-3 .exp-card{transform:rotate(-.4deg)}.exp-cell-4 .exp-card{transform:rotate(.8deg)}}
-@media (max-width:640px){.exp-grid{grid-template-columns:1fr;row-gap:16px;padding-bottom:32px}.exp-cell-2,.exp-cell-3,.exp-cell-4{padding-top:0}.exp-cell .exp-card{transform:none}.exp-card{border-radius:18px;padding:24px 20px 20px}.exp-desc{flex:none}}
-@media (prefers-reduced-motion:reduce){.exp-card{transition:none}.exp-card:hover{transform:none}}
+@media (max-width:1100px){.exp-grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}.exp-cell-2,.exp-cell-4{padding-top:36px}.exp-cell-3{padding-top:0}}
+@media (max-width:640px){.exp-grid{grid-template-columns:1fr;row-gap:16px;padding-bottom:32px}.exp-cell-2,.exp-cell-3,.exp-cell-4{padding-top:0}.exp-card{border-radius:18px;padding:24px 20px 20px}.exp-desc{flex:none}}
 </style>
   </head>
   <body>

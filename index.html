@@ -546,7 +546,7 @@ const VAudio = (() => {
 
   /* ======================= ambient soundtrack (recorded) ======================= */
   // "The Mountain - Concentration / Peace" (seamless loop), played at +5 dB
-  const TRACK_DB = 5;
+  const TRACK_DB = 9;
   const T = { g: null, el: null };
   function buildTrack() {
     T.g = ctx.createGain(); T.g.gain.value = 0; T.g.connect(master);
@@ -888,8 +888,10 @@ const VAudio = (() => {
     "sfx/footstep-grass": 0.55, "sfx/footstep-metal": 0.6, "sfx/scanner-pulse": 0.8
   };
   const lastPlay = {};
-  function play(id, delay) {
+  let revJourney = false;
+  function play(id, delay, keep) {
     if (!started || !pref.on || silent) return;
+    if (revJourney && !keep) return;                               // after Thank You: only the door closing is heard
     const now = ctx.currentTime;
     if (lastPlay[id] && now - lastPlay[id] < 0.12) return;        // never stack the same sound
     lastPlay[id] = now;
@@ -955,6 +957,7 @@ const VAudio = (() => {
   }
 
   function update(now, s) {
+    revJourney = !!s.rev;                                          // after Thank You the journey plays backwards
     if (ui && s) {                                              // seated: shrink to an icon in the corner
       const compact = s.seat > 0.3;
       if (compact !== ui.compact) { ui.compact = compact; ui.root.classList.toggle("compact", compact); }
@@ -1024,8 +1027,8 @@ const VAudio = (() => {
       if (s.acc === "ACCESS_GRANTED") play("sfx/scanner-confirm");
       if (s.acc === "DOOR_OPENING") { play("sfx/door-unlock"); play("sfx/door-hydraulic", 0.9); }
       if (s.acc === "DOOR_OPEN") play("sfx/door-open-confirm");
-      if (s.acc === "DOOR_CLOSING") play("sfx/door-hydraulic");
-      if (s.acc === "IDLE" && prev === "DOOR_CLOSING") play("sfx/hatch-lock-engage");
+      if (s.acc === "DOOR_CLOSING") play("sfx/door-hydraulic", 0, true);
+      if (s.acc === "IDLE" && prev === "DOOR_CLOSING") play("sfx/hatch-lock-engage", 0, true);
     }
     if (s.acc === "HOLDING") {
       const ix = Math.floor(s.hold * 12);
@@ -4988,7 +4991,7 @@ function frame(now) {
   // the front-wall display: welcome while standing (State A), portfolio once seated (State B)
   const DS = displayState(now, roomP);
   VAudio.update(now, { descend, c: tl.c, a: tl.a, h: tl.h, door: dCtl, doorOpen: st.doorOpen,
-                       acc: ACCESS.state, hold: ACCESS.hold, roomP, seat: DS.seat, eye });
+                       acc: ACCESS.state, hold: ACCESS.hold, roomP, seat: DS.seat, eye, rev: JOURNEY.dir < 0 });
   const holo = DS.seat;
   wallActive = holo > 0.97;
   WallUI.enableNav(wallActive);

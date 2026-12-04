@@ -891,7 +891,7 @@ const VAudio = (() => {
   let revJourney = false;
   function play(id, delay, keep) {
     if (!started || !pref.on || silent) return;
-    if (revJourney && !keep) return;                               // after Thank You: only the door closing is heard
+    if (revJourney) return;                                        // after Thank You: no mechanical sounds, ambient only
     const now = ctx.currentTime;
     if (lastPlay[id] && now - lastPlay[id] < 0.12) return;        // never stack the same sound
     lastPlay[id] = now;
@@ -958,6 +958,7 @@ const VAudio = (() => {
 
   function update(now, s) {
     revJourney = !!s.rev;                                          // after Thank You the journey plays backwards
+    if (G.sfx) set(G.sfx.gain, revJourney ? 0 : MIX.sfx, 0.15);    // ...silence every effect (incl. continuous motors); ambient track keeps playing
     if (ui && s) {                                              // seated: shrink to an icon in the corner
       const compact = s.seat > 0.3;
       if (compact !== ui.compact) { ui.compact = compact; ui.root.classList.toggle("compact", compact); }
@@ -1027,8 +1028,8 @@ const VAudio = (() => {
       if (s.acc === "ACCESS_GRANTED") play("sfx/scanner-confirm");
       if (s.acc === "DOOR_OPENING") { play("sfx/door-unlock"); play("sfx/door-hydraulic", 0.9); }
       if (s.acc === "DOOR_OPEN") play("sfx/door-open-confirm");
-      if (s.acc === "DOOR_CLOSING") play("sfx/door-hydraulic", 0, true);
-      if (s.acc === "IDLE" && prev === "DOOR_CLOSING") play("sfx/hatch-lock-engage", 0, true);
+      if (s.acc === "DOOR_CLOSING") play("sfx/door-hydraulic");
+      if (s.acc === "IDLE" && prev === "DOOR_CLOSING") play("sfx/hatch-lock-engage");
     }
     if (s.acc === "HOLDING") {
       const ix = Math.floor(s.hold * 12);

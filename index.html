@@ -482,7 +482,7 @@ const VAudio = (() => {
 
   // --- preferences (session) ----------------------------------------------------
   const PREF_KEY = "venator.audio.v1";
-  let pref = { on: true, vol: 0.7 };
+  let pref = { on: true, vol: 0.85 };
   try { const v = JSON.parse(sessionStorage.getItem(PREF_KEY) || "null"); if (v) pref = Object.assign(pref, v); } catch (e) {}
   const savePref = () => { try { sessionStorage.setItem(PREF_KEY, JSON.stringify(pref)); } catch (e) {} };
 
@@ -546,7 +546,7 @@ const VAudio = (() => {
 
   /* ======================= ambient soundtrack (recorded) ======================= */
   // "The Mountain - Concentration / Peace" (seamless loop), played at +5 dB
-  const TRACK_DB = 9;
+  const TRACK_DB = 22;
   const T = { g: null, el: null };
   function buildTrack() {
     T.g = ctx.createGain(); T.g.gain.value = 0; T.g.connect(master);

@@ -396,6 +396,26 @@ html{scroll-padding-top:112px}
 .fl-io{fill:#efe9fd;stroke:#9b7fe6;stroke-width:1.6}.fl-dec{fill:#fde9c8;stroke:#f0a44a;stroke-width:2}
 .fl-dot{fill:#6b5bb0}.fl-lb{fill:#fff;stroke:#e2dcf5}.fl-lt{font:700 11px var(--sans);fill:#6b5bb0;text-transform:uppercase;letter-spacing:.04em}
 .fl-legend{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin-bottom:22px;font:500 12.5px var(--sans);color:var(--muted)}.lgi{display:inline-flex;align-items:center;gap:8px}
+
+/* brand colors frame */
+.brand-frame{background:#fff;border:1px solid #e4dcfa;border-radius:20px;padding:26px 28px;box-shadow:var(--shadow);margin-bottom:28px;position:relative;overflow:hidden}
+.brand-frame::before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--grad)}
+.bf-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px}
+.bf-eyebrow{font:600 11px var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--violet-500)}
+.bf-head h4{font:600 22px var(--head);color:var(--ink);margin-top:2px}
+.bf-toggle{display:inline-flex;align-items:center;gap:8px;font:600 13.5px var(--head);color:var(--violet-600);background:#f4effe;border:1px solid #e0d4fb;border-radius:99px;padding:9px 16px;cursor:pointer;transition:background .2s}
+.bf-toggle:hover{background:#ebe2fd}
+.bf-toggle svg{transition:transform .3s}.bf-toggle[aria-expanded=true] svg{transform:rotate(180deg)}
+.bf-main{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.bf-item{background:#faf8ff;border-radius:14px;padding:16px 18px}
+.bf-item small{display:block;font:600 11px var(--head);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
+.bf-item .sw-row{margin:0}.bf-item .chip-c{width:112px;height:54px}
+.bf-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s ease}
+.bf-more.open{grid-template-rows:1fr}
+.bf-more-in{overflow:hidden}
+.bf-scales{display:grid;grid-template-columns:1fr 1fr;gap:24px;border-top:1px dashed #dcd6ef;margin-top:22px;padding-top:24px}
+.pal-two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media (max-width:700px){.bf-main,.bf-scales,.pal-two{grid-template-columns:1fr}.bf-head{flex-wrap:wrap}}
 </style>
 </head>
 <body>
@@ -552,7 +572,7 @@ html{scroll-padding-top:112px}
 <section id="style">
   <div class="wrap">
     <div class="head center reveal"><div class="eyebrow">Style guide</div><h2 class="title">Color Palette</h2><p class="lead">Click any swatch to copy its hex value. Pills show contrast against black and white.</p></div>
-    <div class="pal-grid reveal" id="palette"></div>
+    <div class="reveal" id="palette"></div>
 
     <div class="glass-demo reveal">
       <h3><span class="grad-text">Glass Morphism Style</span></h3>
@@ -711,8 +731,10 @@ const PAL=[['Innov Violet','violet',['#f2ebfd','#d6c2f9','#c3a4f7','#a77bf3','#9
 ['Techie Blue','blue',['#e9effd','#bbcff9','#9ab7f6','#6c96f2','#5082ef','#2563eb','#215ad6','#1a46a7','#143681','#0f2a63']],
 ['Feedbacks','',[['Info-400','#39a7bd'],['Info-600','#0784a2'],['Warn-400','#e19238'],['Warn-600','#c06c05'],['Error-400','#e35151'],['Error-600','#c82323'],['Success-400','#37ab87'],['Success-600','#059669']]],
 ['Neutrals','grey',['#ededed','#c8c8c8','#aeaeae','#898989','#727272','#4e4e4e','#484848','#383838','#2b2b2b','#212121']]];
-$('#palette').innerHTML=PAL.map(([t,p,arr])=>`<div class="pal"><h4>${t}</h4>${arr.map((x,i)=>{const[n,h]=Array.isArray(x)?x:[`${p}-${S[i]}`,x];const b=cr(h,'#000000'),w=cr(h,'#ffffff');const[r,g,bb]=rgb(h);
- return `<div class="sw-row"><div class="chip-c" data-hex="${h}" style="background:${h}"><div class="ct"><b>● ${b.toFixed(2)} ${gr(b)}</b><b>○ ${w.toFixed(2)} ${gr(w)}</b></div></div><div class="t"><b>${n}</b><span>${h}</span><br><span>rgb(${r}, ${g}, ${bb})</span></div></div>`}).join('')}</div>`).join('');
+const row=(n,h)=>{const b=cr(h,'#000000'),w=cr(h,'#ffffff');const[r,g,bb]=rgb(h);return `<div class="sw-row"><div class="chip-c" data-hex="${h}" style="background:${h}"><div class="ct"><b>● ${b.toFixed(2)} ${gr(b)}</b><b>○ ${w.toFixed(2)} ${gr(w)}</b></div></div><div class="t"><b>${n}</b><span>${h}</span><br><span>rgb(${r}, ${g}, ${bb})</span></div></div>`};
+const col=([t,p,arr])=>`<div class="pal"><h4>${t}</h4>${arr.map((x,i)=>Array.isArray(x)?row(x[0],x[1]):row(`${p}-${S[i]}`,x)).join('')}</div>`;
+$('#palette').innerHTML=`<div class="brand-frame"><div class="bf-head"><div><span class="bf-eyebrow">Brand colors</span><h4>Primary &amp; Secondary</h4></div><button class="bf-toggle" id="bfToggle" aria-expanded="false" aria-controls="bfMore"><span>View full scales</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div><div class="bf-main"><div class="bf-item"><small>Primary</small>${row('violet-500','#7c3aed')}</div><div class="bf-item"><small>Secondary</small>${row('blue-500','#2563eb')}</div></div><div class="bf-more" id="bfMore"><div class="bf-more-in"><div class="bf-scales">${col(PAL[0])}${col(PAL[1])}</div></div></div></div><div class="pal-two">${col(PAL[2])}${col(PAL[3])}</div>`;
+$('#bfToggle').onclick=function(){const o=this.getAttribute('aria-expanded')!=='true';this.setAttribute('aria-expanded',o);$('#bfMore').classList.toggle('open',o);this.firstChild.textContent=o?'Hide full scales':'View full scales'};
 document.querySelectorAll('.chip-c').forEach(c=>c.onclick=()=>{navigator.clipboard?.writeText(c.dataset.hex).catch(()=>{});const t=$('#copied');t.textContent='Copied '+c.dataset.hex;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1400)});
 
 /* screens */

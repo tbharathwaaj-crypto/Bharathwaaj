@@ -243,6 +243,114 @@ table.t td code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:
 .kpi .v{font-family:var(--font-display);font-size:120px;color:var(--p-500)!important;line-height:1;color:var(--text-primary);letter-spacing:-.03em}
 .kpi .k{font-size:14px;color:var(--text-secondary);margin-top:10px}
 
+
+/* ---------- showcase screens (built only from FLEXI tokens + components) ---------- */
+.screen-slide{padding:34px 44px 46px}
+.screen-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:16px}
+.screen-head .eyebrow{margin-bottom:8px}
+.screen-head .title{font-size:34px}
+.app{flex:1;min-height:0;display:grid;grid-template-columns:224px minmax(0,1fr);background:var(--bg);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--elev-4);color:var(--text-primary)}
+.app-side{background:var(--surface);border-right:1px solid var(--border);padding:20px 14px;display:flex;flex-direction:column;gap:3px;font-family:var(--font-heading);min-height:0}
+.logo{display:flex;align-items:center;gap:10px;padding:0 8px 18px;font-family:var(--font-display);font-size:20px;color:var(--text-primary)}
+.logo i{width:30px;height:30px;border-radius:var(--radius-sm);background:linear-gradient(135deg,var(--p-500),var(--s-500));display:grid;place-items:center;color:#fff;font-style:normal;font-size:15px}
+.nav{display:flex;align-items:center;gap:10px;padding:9px 12px;border-radius:var(--radius-sm);font-size:14px;font-weight:600;color:var(--text-secondary)}
+.nav svg{width:18px;height:18px;flex:none}
+.nav.on{background:var(--p-50);color:var(--p-700)}
+[data-mode="dark"] .nav.on{background:color-mix(in srgb,var(--p-500) 18%,transparent);color:var(--p-200)}
+.nav .badge{margin-left:auto}
+.side-label{padding:16px 12px 6px}
+.app-main{display:flex;flex-direction:column;min-width:0;min-height:0}
+.app-top{height:64px;flex:none;display:flex;align-items:center;gap:12px;padding:0 22px;background:var(--surface);border-bottom:1px solid var(--border)}
+.app-top h3{font-family:var(--font-heading);font-size:20px;font-weight:700;color:var(--text-primary);line-height:1.1}
+.app-top small{display:block;font-family:var(--font-body);font-size:12px;font-weight:400;color:var(--text-secondary);margin-top:3px}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--n-300),var(--n-600));flex:none;border:2px solid var(--surface);box-shadow:var(--elev-1)}
+.app-body{flex:1;min-height:0;padding:16px 20px 18px;display:grid;gap:14px}
+.panel{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-md);min-height:0;min-width:0}
+.panel-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px 0}
+.panel-h h4{font-family:var(--font-heading);font-size:15px;font-weight:700;color:var(--text-primary)}
+.panel-h p{font-size:12px;color:var(--text-secondary);margin-top:2px}
+.tag.sm{height:26px;font-size:12px;padding:0 10px}
+.dot-i{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+/* dashboard */
+.kpi-tile{padding:14px 16px;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto auto auto;column-gap:10px}
+.kpi-tile .v{font-family:var(--font-display);font-size:30px;line-height:1.1;margin-top:6px;color:var(--text-primary);letter-spacing:-.02em}
+.kpi-tile svg{grid-row:2/4;grid-column:2;width:96px;height:40px;align-self:end}
+.delta{font-size:12px;font-weight:600;margin-top:4px;display:flex;gap:6px;align-items:center}
+.delta span{color:var(--text-placeholder);font-weight:400}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--text-secondary);align-items:center}
+.legend i{width:18px;height:0;border-top:2px solid;display:inline-block;margin-right:6px;vertical-align:middle}
+.chart-wrap{position:relative;padding:4px 10px 6px}
+.chart-wrap .tip{position:absolute;pointer-events:none;white-space:nowrap;opacity:0;transition:opacity var(--dur-swift) var(--ease-standard);transform:translate(-50%,-100%);font-size:12px}
+.chart-wrap .tip b{display:block;font-family:var(--font-heading);font-size:13px;color:var(--text-primary)}
+.mini-t td,.mini-t th{padding:6px 14px!important}
+[data-mode="dark"] .tag.sel{background:color-mix(in srgb,var(--p-500) 24%,transparent);color:var(--p-100)}
+.mini-t td{font-size:13px}
+/* agent */
+.log{display:flex;flex-direction:column;gap:12px;padding:4px 18px 12px;overflow:hidden;flex:1;min-height:0}
+.msg{display:flex;gap:12px;align-items:flex-start}
+.msg .who{width:30px;height:30px;border-radius:50%;flex:none;display:grid;place-items:center;font-family:var(--font-heading);font-weight:700;font-size:12px;color:#fff}
+.msg .bubble{font-size:13.5px;line-height:1.55;color:var(--text-body)}
+.msg .bubble b{color:var(--text-primary);font-family:var(--font-heading)}
+.tool{display:flex;align-items:center;gap:10px;padding:8px 12px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface-2);font-size:12.5px;color:var(--text-body)}
+.tool .mono{color:var(--text-primary)}
+.stat3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.stat3 b{display:block;font-family:var(--font-display);font-weight:400;font-size:22px;color:var(--text-primary)}
+.stat3 span{font-size:11px;color:var(--text-secondary)}
+.caret{display:inline-block;width:2px;height:15px;background:var(--p-400);vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+
+
+/* ---------- added from Figma: toggle, radio, avatar, calendar, table cells, tour, sidebar, cards ---------- */
+.tgl{--w:36px;--h:20px;width:var(--w);height:var(--h);border-radius:var(--radius-pill);background:var(--n-200);position:relative;display:inline-block;flex:none;cursor:pointer;transition:background var(--dur-swift) var(--ease-standard)}
+.tgl::after{content:"";position:absolute;top:2px;left:2px;width:calc(var(--h) - 4px);height:calc(var(--h) - 4px);border-radius:50%;background:#fff;box-shadow:var(--elev-1);transition:left var(--dur-swift) var(--ease-standard)}
+.tgl.on{background:var(--p-500)}.tgl.on::after{left:calc(var(--w) - var(--h) + 2px)}
+.tgl.sm{--w:28px;--h:16px}.tgl.lg{--w:44px;--h:24px}
+.tgl.dis{opacity:.4;cursor:not-allowed}
+[data-mode="dark"] .tgl{background:var(--border-strong)}[data-mode="dark"] .tgl.on{background:var(--p-500)}
+.rad{--s:20px;width:var(--s);height:var(--s);border-radius:50%;border:1.75px solid var(--p-500);display:inline-grid;place-items:center;background:var(--surface);flex:none}
+.rad.on::after{content:"";width:calc(var(--s) / 2);height:calc(var(--s) / 2);border-radius:50%;background:var(--p-500)}
+.rad.sm{--s:16px}.rad.lg{--s:24px}
+.rad.dis{border-color:var(--n-200);background:var(--n-100)}.rad.dis.on::after{background:var(--n-300)}
+.rad.hover{box-shadow:0 0 0 6px var(--p-50)}
+[data-mode="dark"] .rad.hover{box-shadow:0 0 0 6px color-mix(in srgb,var(--p-500) 20%,transparent)}
+.av{--s:40px;width:var(--s);height:var(--s);border-radius:50%;display:inline-grid;place-items:center;color:#fff;font-family:var(--font-heading);font-weight:700;font-size:calc(var(--s) * .36);position:relative;flex:none;background:linear-gradient(135deg,var(--p-400),var(--p-700));border:2px solid var(--surface)}
+.av.s{background:linear-gradient(135deg,var(--s-400),var(--s-700))}.av.n{background:linear-gradient(135deg,var(--n-300),var(--n-600))}
+.av .st{position:absolute;right:-2px;bottom:-2px;width:32%;height:32%;min-width:8px;min-height:8px;border-radius:50%;background:var(--success);border:2px solid var(--surface)}
+.av .ct{position:absolute;right:-6px;top:-6px;min-width:18px;height:18px;padding:0 4px;border-radius:999px;background:var(--error);color:#fff;font-size:10px;display:grid;place-items:center;border:2px solid var(--surface)}
+.av-stack{display:flex}.av-stack .av+.av{margin-left:-10px}
+.cal{font-family:var(--font-heading);width:100%}
+.cal-h{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.cal-h b{font-size:15px;font-weight:700;color:var(--text-primary)}.cal-h span{font-size:15px;color:var(--text-placeholder)}
+.navb{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--p-50);color:var(--p-600);font-size:14px;flex:none}
+[data-mode="dark"] .navb{background:color-mix(in srgb,var(--p-500) 18%,transparent);color:var(--p-200)}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px 0;text-align:center;font-size:13px}
+.cal-g .w{font-size:11px;font-weight:600;color:var(--text-placeholder);padding:4px 0;text-transform:uppercase;letter-spacing:.04em}
+.cal-g .d{height:34px;display:grid;place-items:center;color:var(--text-body);position:relative}
+.cal-g .d i{font-style:normal;width:32px;height:32px;display:grid;place-items:center;border-radius:50%}
+.cal-g .d.mut{color:var(--text-disabled)}
+.cal-g .d.today i{border:1.5px solid var(--p-500);color:var(--p-600);font-weight:700}
+.cal-g .d.sel i{background:var(--p-500);color:#fff;font-weight:700}
+.cal-g .d.rng{background:var(--p-50)}.cal-g .d.rs{background:linear-gradient(90deg,transparent 50%,var(--p-50) 50%)}.cal-g .d.re{background:linear-gradient(90deg,var(--p-50) 50%,transparent 50%)}
+.icb{width:30px;height:30px;border-radius:var(--radius-sm);display:inline-grid;place-items:center;background:var(--p-50);color:var(--p-600);flex:none}
+.icb svg{width:15px;height:15px}
+.tour{width:300px;background:var(--surface);border-radius:var(--radius-md);box-shadow:var(--elev-4);padding:18px;font-family:var(--font-heading);position:relative}
+.tour h5{font-size:18px;font-weight:700;color:var(--text-primary);margin:4px 0 12px;line-height:1.25}
+.tour p{font-size:12.5px;color:var(--text-secondary);line-height:1.5;margin:12px 0 14px}
+.sbar{background:var(--surface);border-radius:var(--radius-md);box-shadow:var(--elev-3);padding:12px;display:flex;flex-direction:column;gap:2px;font-family:var(--font-heading)}
+.sbar .it{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:var(--radius-sm);font-size:14px;color:var(--text-secondary);position:relative}
+.sbar .it svg{width:18px;height:18px;flex:none}
+.sbar .it.on{color:var(--p-600);font-weight:600}
+.sbar .it.on::after{content:"";position:absolute;right:-12px;top:8px;bottom:8px;width:3px;border-radius:3px;background:var(--p-500)}
+.sbar.mini .it{padding:10px;justify-content:center}
+.sbar.mini .it.on{background:var(--p-100)}.sbar.mini .it.on::after{display:none}
+.hero-img{border-radius:var(--radius-sm);background:radial-gradient(circle at 50% 38%,color-mix(in srgb,var(--p-300) 70%,transparent),transparent 45%),linear-gradient(180deg,#191b33,#2a2050 60%,var(--p-500));position:relative;overflow:hidden}
+.drawer{background:var(--surface);border-radius:var(--radius-md);box-shadow:var(--elev-4);padding:20px;font-family:var(--font-heading);display:flex;flex-direction:column}
+.drawer .note{background:var(--p-50);border-radius:var(--radius-sm);padding:14px;margin-top:16px}
+[data-mode="dark"] .drawer .note{background:color-mix(in srgb,var(--p-500) 14%,transparent)}
+.dstat{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:10px 0;margin-top:14px}
+.dstat div{display:flex;flex-direction:column;gap:3px;font-size:11px;color:var(--text-secondary)}
+.dstat b{font-size:15px;color:var(--text-primary)}
+
 /* ---------- print: one slide per page ---------- */
 @media print{
   @page{size:1600px 900px;margin:0}
@@ -288,7 +396,7 @@ table.t td code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:
     <div class="card kpi"><div class="v">4</div><div class="k">Brand themes: NeuraGlow, Cognivia, Synaptra, Lumora</div></div>
     <div class="card kpi"><div class="v">2</div><div class="k">Modes: light and dark, from one token set</div></div>
     <div class="card kpi"><div class="v">14</div><div class="k">Colour scales of 10 steps, plus feedback and neutral</div></div>
-    <div class="card kpi"><div class="v">24</div><div class="k">Component families, from Buttons to Drawers</div></div>
+    <div class="card kpi"><div class="v">29</div><div class="k">Component families, from Buttons to Drawers</div></div>
     <div class="card" style="grid-column:span 4;padding:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px">
       <div><div class="label">Theming</div><p class="side-note" style="margin-top:10px;font-size:15px">Brand colours sit behind semantic tokens, so a theme swap changes every component and leaves the markup alone.</p></div>
       <div><div class="label">Scalable tokens</div><p class="side-note" style="margin-top:10px;font-size:15px">Three tiers: global values, semantic roles, then component tokens such as <code class="mono">Button / primary / background-default</code>.</p></div>
@@ -667,11 +775,146 @@ table.t td code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:
   <div class="foot"><b>FLEXI</b><span>03 · Components</span></div>
 </section>
 
+
+<!-- 29 TOGGLE / RADIO / AVATARS ======================================== -->
+<section class="slide" data-title="Toggle, radio and avatars">
+  <div class="slide-head"><div><div class="eyebrow">Components</div><h2 class="title">Toggle, radio &amp; avatars</h2></div>
+    <p class="lede">Toggle and radio come in sm, md and lg with default, hover and disabled states. Avatars come in five sizes, with a status dot, a count badge or a name.</p></div>
+  <div class="body grid" style="grid-template-columns:.9fr 1.15fr 1.15fr;gap:22px;align-items:start">
+    <div class="card" style="padding:22px">
+      <div class="label" style="margin-bottom:16px">Toggle · click to switch</div>
+      <div id="tglGrid" style="display:grid;grid-template-columns:60px repeat(4,auto);gap:16px 20px;align-items:center;justify-content:start"></div>
+      <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:14px;font-family:var(--font-heading);font-size:14px;color:var(--text-body)" id="tglList"></div>
+    </div>
+    <div class="card" style="padding:22px">
+      <div class="label" style="margin-bottom:16px">Radio buttons</div>
+      <div id="radGrid" style="display:grid;grid-template-columns:70px repeat(3,1fr);gap:16px 14px;align-items:center"></div>
+      <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--border);display:grid;grid-template-columns:1fr 1fr;gap:14px;font-family:var(--font-heading);font-size:14px;color:var(--text-body)" id="radList"></div>
+    </div>
+    <div class="card" style="padding:22px">
+      <div class="label" style="margin-bottom:16px">Avatars · 56 / 48 / 40 / 32 / 24</div>
+      <div id="avSizes" style="display:flex;gap:14px;align-items:center"></div>
+      <div class="label" style="margin:24px 0 14px">Status, count &amp; group</div>
+      <div id="avStates" style="display:flex;gap:18px;align-items:center"></div>
+      <div class="label" style="margin:24px 0 14px">With name</div>
+      <div id="avNames" style="display:flex;flex-direction:column;gap:14px"></div>
+    </div>
+  </div>
+  <div class="foot"><b>FLEXI</b><span>03 · Components</span></div>
+</section>
+
+<!-- 30 CALENDAR + TABLE ================================================== -->
+<section class="slide" data-title="Calendar and table">
+  <div class="slide-head"><div><div class="eyebrow">Components</div><h2 class="title">Calendar &amp; table</h2></div>
+    <p class="lede">The calendar opens from the date field for a single date or a range. Table cells cover headers, text, numbers, dates, status icons, selection and actions.</p></div>
+  <div class="body" style="display:grid;grid-template-rows:auto 1fr;gap:22px">
+    <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px">
+      <div class="card" style="padding:18px 20px"><div class="label" style="margin-bottom:12px">Single date</div><div class="cal" id="cal1"></div></div>
+      <div class="card" style="padding:18px 20px"><div class="label" style="margin-bottom:12px">Date range</div><div class="cal" id="cal2"></div></div>
+      <div class="card" style="padding:18px 20px;display:flex;flex-direction:column;gap:12px">
+        <div class="label">Year picker</div>
+        <div class="cal-h" style="margin:0"><span>September</span><b style="padding:2px 10px;border-radius:6px;background:var(--p-50);color:var(--p-700)">2020</b><span style="flex:1"></span><span class="navb">‹</span><span class="navb">›</span></div>
+        <div id="yearGrid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:6px;font-family:var(--font-heading);font-size:13px;text-align:center"></div>
+        <div class="field" style="margin-top:auto"><label>Date range</label><div class="input focus">02/07/2023 &nbsp;–&nbsp; 09/07/2023<span style="flex:1"></span><span data-ic="cal"></span></div></div>
+      </div>
+    </div>
+    <div class="card tcard"><h4>Table cells <small>header · text · number · date · status · selection · actions</small></h4><table class="t" id="cellTable"></table></div>
+  </div>
+  <div class="foot"><b>FLEXI</b><span>03 · Components</span></div>
+</section>
+
+<!-- 31 TOUR / MODALS / DRAWER / ALERTS =================================== -->
+<section class="slide" data-title="Guided tour, modals, drawer and alerts">
+  <div class="slide-head"><div><div class="eyebrow">Components</div><h2 class="title">Guided tour, modals &amp; drawer</h2></div>
+    <p class="lede">Overlays sit on elevation 04. Alerts are a separate component from toasts: they carry a status bar along the bottom and no action link.</p></div>
+  <div class="body grid" style="grid-template-columns:300px 1fr 1fr 330px;gap:22px;align-items:start">
+    <div><div class="label" style="margin-bottom:12px">Guided tour</div>
+      <div class="tour"><div style="display:flex;justify-content:space-between;font-size:13px;color:var(--text-secondary)"><span>1/3</span><span>✕</span></div>
+        <h5>What is a guided tour component?</h5>
+        <div style="height:120px;border-radius:var(--radius-sm);background:var(--surface-3);display:grid;place-items:center">
+          <svg viewBox="0 0 120 80" style="width:130px;color:var(--text-secondary)"><rect x="10" y="10" width="70" height="44" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 22h30M20 32h44M20 42h22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m70 40 26 10-11 4 9 13-6 4-9-13-8 9z" fill="var(--p-500)" stroke="var(--surface)" stroke-width="2" stroke-linejoin="round"/></svg></div>
+        <p>A guided tour walks new users through the interface, one highlighted element at a time.</p>
+        <div style="display:flex;align-items:center;gap:10px"><span style="display:flex;gap:5px"><i class="dot-i" style="background:var(--p-500);width:18px;border-radius:4px"></i><i class="dot-i" style="background:var(--n-200)"></i><i class="dot-i" style="background:var(--n-200)"></i></span><span style="flex:1"></span><button class="btn ghost sm">Skip</button><button class="btn primary sm">Next</button></div></div>
+    </div>
+    <div><div class="label" style="margin-bottom:12px">Modal · announcement</div>
+      <div class="card" style="padding:22px;box-shadow:var(--elev-4);border-color:transparent;font-family:var(--font-heading);position:relative">
+        <span style="position:absolute;right:18px;top:16px;color:var(--text-placeholder)">✕</span>
+        <h3 style="font-size:22px;font-weight:800;line-height:1.25;color:var(--text-primary);padding-right:24px">Discover our new AI-powered tool</h3>
+        <p style="font-size:13.5px;color:var(--text-secondary);margin:10px 0;line-height:1.5">We're excited to introduce a feature that simplifies your workflow. With AI, you can:</p>
+        <ul style="font-size:13.5px;color:var(--text-secondary);line-height:1.8;padding-left:18px"><li>Generate content in seconds</li><li>Analyse data effortlessly</li><li>Get recommendations tailored to your needs</li></ul>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px"><button class="btn outline">Maybe later</button><button class="btn primary">Try it now</button></div></div>
+      <div class="label" style="margin:22px 0 12px">Modal · confirm</div>
+      <div class="card" style="padding:22px;box-shadow:var(--elev-4);border-color:transparent;text-align:center;font-family:var(--font-heading);position:relative">
+        <span style="position:absolute;right:18px;top:16px;color:var(--text-placeholder)">✕</span>
+        <h3 style="font-size:20px;font-weight:700;color:var(--text-primary)">Delete this workflow?</h3>
+        <p style="font-size:13.5px;color:var(--text-secondary);margin:8px 0 16px;line-height:1.5">This removes 12 runs and their history. You can't undo it.</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px"><button class="btn o-danger">Cancel</button><button class="btn primary">Delete</button></div></div>
+    </div>
+    <div><div class="label" style="margin-bottom:12px">Alerts · 4 tones</div><div id="alertCol" style="display:flex;flex-direction:column;gap:12px"></div></div>
+    <div><div class="label" style="margin-bottom:12px">Drawer</div>
+      <div class="drawer" style="height:560px">
+        <div style="display:flex;justify-content:space-between;align-items:flex-start"><h3 style="font-size:22px;font-weight:800;color:var(--p-600)">Code Migrator</h3><span style="color:var(--text-placeholder)">✕</span></div>
+        <p style="font-size:13.5px;color:var(--text-body);margin-top:6px;line-height:1.45">Converts Ruby code to Spring Boot with optimised migration.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:12px"><span class="tag sm out" style="border-color:var(--p-300)">#1 in Agents</span><span class="tag sm out" style="border-color:var(--p-300)">Code Migration</span><span class="tag sm out" style="border-color:var(--p-300)">Development</span><span class="tag sm out" style="border-color:var(--p-300)">Backend</span></div>
+        <div class="dstat"><div>Category<b>&lt;/&gt;</b>Type</div><div>Developed by<b><span data-ic="users"></span></b>Name</div><div>Relevance<b>9.5/10</b>Score</div><div>Rating<b>4.5 ★</b>Out of 5</div></div>
+        <div class="note"><b style="font-size:16px;color:var(--text-primary)">What it's for</b><p style="font-size:12.5px;color:var(--text-secondary);line-height:1.55;margin-top:6px">Helps teams moving from Ruby on Rails to Java Spring Boot. How well it works depends on the application's complexity, language differences and the conversion agent's capabilities.</p></div>
+        <button class="btn gradient" style="margin-top:auto;width:100%">Use this agent</button>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><b>FLEXI</b><span>03 · Components</span></div>
+</section>
+
+<!-- 32 CARDS + SIDEBAR =================================================== -->
+<section class="slide" data-title="Cards and sidebar">
+  <div class="slide-head"><div><div class="eyebrow">Components</div><h2 class="title">Cards &amp; sidebar</h2></div>
+    <p class="lede">Four card types for learning paths, content, articles and profiles. The sidebar has expanded and collapsed widths, with the active item marked in the brand colour.</p></div>
+  <div class="body grid" style="grid-template-columns:repeat(4,1fr) 230px 62px;gap:20px;align-items:start">
+    <div class="card" style="padding:12px;box-shadow:var(--elev-3);border-color:transparent;font-family:var(--font-heading)">
+      <div class="hero-img" style="height:140px"></div>
+      <h4 style="font-size:17px;font-weight:700;margin:14px 4px 6px;color:var(--text-primary)">Gen AI 101 learning path</h4>
+      <p style="font-size:12.5px;color:var(--text-secondary);line-height:1.5;margin:0 4px">Twelve short lessons on prompts, retrieval and agents, with a hands-on project at the end.</p>
+      <a style="font-size:12.5px;color:var(--p-600);margin:6px 4px 0;display:block">Read more</a>
+      <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--text-placeholder);margin:14px 4px 10px;padding-top:10px;border-top:1px solid var(--border)"><span>Due 12 Jan</span><span style="display:flex;gap:4px;align-items:center"><span data-ic="eye"></span>840</span></div>
+      <button class="btn gradient" style="width:100%">Start path</button>
+    </div>
+    <div class="card" style="padding:16px;box-shadow:var(--elev-3);border-color:transparent;font-family:var(--font-heading)">
+      <div style="display:flex;justify-content:space-between"><span class="icb" style="width:38px;height:38px;background:color-mix(in srgb,var(--warning) 18%,transparent);color:var(--warning)"><span data-ic="code"></span></span><span style="color:var(--p-500)"><span data-ic="heart"></span></span></div>
+      <h4 style="font-size:17px;font-weight:700;margin:14px 0 6px;color:var(--text-primary);line-height:1.3">User-defined tool editing test case</h4>
+      <p style="font-size:12.5px;color:var(--text-secondary);line-height:1.5">An agent that plans and runs test cases on its own, based on what you define.</p>
+      <div style="font-size:12px;color:var(--text-secondary);margin-top:14px;display:flex;flex-direction:column;gap:6px"><span style="display:flex;gap:6px;align-items:center"><span data-ic="user"></span>Michael Scott</span><span style="display:flex;gap:6px;align-items:center"><span data-ic="cal"></span>12/06/2026</span></div>
+      <div style="display:flex;gap:6px;justify-content:flex-end;margin-top:12px"><span class="icb" style="background:var(--surface-3);color:var(--text-secondary)"><span data-ic="copy"></span></span><span class="icb" style="background:var(--surface-3);color:var(--text-secondary)"><span data-ic="share"></span></span><span class="icb" style="background:var(--success);color:#fff"><span data-ic="play"></span></span></div>
+    </div>
+    <div class="card" style="padding:12px;box-shadow:var(--elev-3);border-color:transparent;font-family:var(--font-heading)">
+      <div class="hero-img" style="height:150px"></div>
+      <div style="padding:12px 4px 4px"><span class="chip" style="background:color-mix(in srgb,var(--s-500) 16%,transparent);color:var(--s-700);height:22px;font-size:11px">Generative AI</span>
+      <h4 style="font-size:17px;font-weight:700;margin:10px 0 6px;color:var(--text-primary);line-height:1.3">Code smarter, deploy safer: trust AI with guardrails</h4>
+      <p style="font-size:12.5px;color:var(--text-secondary);line-height:1.5">How teams ship AI features faster while keeping review and audit in place.</p>
+      <a style="font-size:12.5px;color:var(--p-600);margin-top:10px;display:block">Learn more</a></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <div class="card" style="padding:14px;box-shadow:var(--elev-3);border-color:transparent;font-family:var(--font-heading)">
+        <div style="display:flex;justify-content:space-between;align-items:center"><span class="chip">Tag</span><span style="color:var(--text-placeholder)">⋮</span></div>
+        <h4 style="font-size:18px;font-weight:800;margin:10px 0 2px;color:var(--text-primary)">Roadmap review</h4>
+        <div style="font-size:13px;font-weight:600;color:var(--text-body)">Q1 planning</div>
+        <div class="hero-img" style="height:70px;margin:10px 0"></div>
+        <div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--text-secondary)"><span>Test cases generated (25)</span><span>Today, 10:30</span></div>
+      </div>
+      <div style="height:236px;border-radius:var(--radius-md);background:radial-gradient(circle at 50% 36%,color-mix(in srgb,var(--p-300) 80%,transparent) 0 22%,transparent 23%),radial-gradient(ellipse 60% 40% at 50% 92%,color-mix(in srgb,var(--p-300) 70%,transparent) 0 60%,transparent 61%),linear-gradient(160deg,var(--p-400),var(--p-800));position:relative;overflow:hidden;box-shadow:var(--elev-3)">
+        <div style="position:absolute;left:0;right:0;bottom:0;padding:14px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font-family:var(--font-heading)">
+          <b style="font-size:16px">Jenifer</b><div style="font-size:11.5px;opacity:.85">Senior designer</div><div style="font-size:11.5px;opacity:.75;margin-top:4px">Crafting thoughtful user experiences.</div></div></div>
+    </div>
+    <div class="sbar" id="sbarFull"></div>
+    <div class="sbar mini" id="sbarMini" style="padding:8px"></div>
+  </div>
+  <div class="foot"><b>FLEXI</b><span>03 · Components</span></div>
+</section>
+
 <!-- 29 INVENTORY ======================================================== -->
 <section class="slide" data-title="Component inventory">
   <div class="slide-head"><div><div class="eyebrow">Components</div><h2 class="title">Component inventory</h2></div>
     <p class="lede">Every component family in the FLEXI library, with its variants and states.</p></div>
-  <div class="body grid" style="grid-template-columns:repeat(4,1fr);gap:14px;align-content:start" id="inventory"></div>
+  <div class="body grid" style="grid-template-columns:repeat(5,1fr);gap:12px;align-content:start" id="inventory"></div>
   <div class="foot"><b>FLEXI</b><span>03 · Components</span></div>
 </section>
 
@@ -681,6 +924,166 @@ table.t td code{font-family:ui-monospace,Menlo,monospace;font-size:12.5px;color:
     <p class="lede">Inconsistencies found in the Figma source while building this deck. Fix these upstream so the tokens and docs stay in sync.</p></div>
   <div class="body grid" style="grid-template-columns:1fr 1fr;gap:14px 28px;align-content:start" id="qaList"></div>
   <div class="foot"><b>FLEXI</b><span>Appendix</span></div>
+</section>
+
+
+<!-- 31 DIVIDER: SHOWCASE ================================================ -->
+<section class="slide divider" data-title="Section · Showcase">
+  <div class="eyebrow">Section 04</div>
+  <div><div class="num">04</div><div class="t">Showcase</div><p>Two product screens assembled only from FLEXI tokens and components. Pick a brand theme on the Brand themes slide and both screens follow it.</p></div>
+  <div class="foot"><b>FLEXI</b><span>Showcase</span></div>
+</section>
+
+<!-- 32 SCREEN: ANALYTICS DASHBOARD ====================================== -->
+<section class="slide screen-slide" data-title="Screen · Analytics dashboard">
+  <div class="screen-head"><div><div class="eyebrow">Showcase · Screen 1 of 2 · Light mode</div><h2 class="title">Analytics dashboard</h2></div>
+    <div style="display:flex;gap:8px"><span class="chip">Sidebar · Inputs · Buttons · Toggle · Avatar · Tags · Table · Progress ring · Alerts · Pagination</span></div></div>
+  <div class="app" data-mode="light">
+    <aside class="app-side">
+      <div class="logo"><i>F</i>Pulse</div>
+      <div class="nav on"><span data-ic="grid"></span>Overview</div>
+      <div class="nav"><span data-ic="chart"></span>Reports</div>
+      <div class="nav"><span data-ic="users"></span>Audiences</div>
+      <div class="nav"><span data-ic="flag"></span>Campaigns<span class="badge" style="width:22px;height:22px;background:var(--error);font-size:11px">3</span></div>
+      <div class="nav"><span data-ic="coin"></span>Revenue</div>
+      <div class="label side-label">Workspace</div>
+      <div class="nav"><span data-ic="doc"></span>Exports</div>
+      <div class="nav"><span data-ic="gear"></span>Settings</div>
+      <div class="kb" style="margin-top:auto;padding:14px">
+        <div style="font-weight:700;font-size:14px;color:var(--text-primary)">Pro plan</div>
+        <div style="font-size:12px;color:var(--text-secondary);margin:4px 0 10px">7,420 of 10,000 events</div>
+        <div class="bar"><i style="width:74%"></i></div>
+        <button class="btn outline sm" style="width:100%;margin-top:12px">Upgrade</button>
+      </div>
+    </aside>
+    <div class="app-main">
+      <div class="app-top">
+        <div><h3>Overview<small>Last updated 2 minutes ago</small></h3></div>
+        <span style="flex:1"></span>
+        <div class="input" style="width:240px"><span data-ic="search"></span><span class="ph">Search metrics, reports…</span></div>
+        <div class="input" style="width:210px">01/01/2026 – 30/11/2026<span style="flex:1"></span><span data-ic="cal"></span></div>
+        <button class="btn outline sm"><span data-ic="down"></span>Export</button>
+        <button class="btn primary sm"><span data-ic="plus"></span>New report</button>
+        <span class="av" style="--s:38px">AK<span class="st"></span></span>
+      </div>
+      <div class="app-body" style="grid-template-rows:auto 1fr 1fr">
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px" id="kpiRow"></div>
+        <div style="display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:14px;min-height:0">
+          <div class="panel" style="display:flex;flex-direction:column">
+            <div class="panel-h"><div><h4>Revenue</h4><p>Monthly, in USD thousands</p></div>
+              <div style="display:flex;gap:16px;align-items:center">
+                <label style="display:flex;gap:8px;align-items:center;font-size:12px;color:var(--text-secondary)"><span class="tgl sm on"></span>Compare</label><div class="legend"><span><i style="border-color:var(--p-500)"></i>2026</span><span><i style="border-color:var(--s-500);border-top-style:dashed"></i>2025</span></div>
+                <div style="display:flex;gap:6px"><span class="tag sm">7D</span><span class="tag sm">30D</span><span class="tag sm sel">12M</span></div></div></div>
+            <div class="chart-wrap" id="revChart" style="flex:1;min-height:0"></div>
+          </div>
+          <div class="panel" style="display:flex;flex-direction:column">
+            <div class="panel-h"><div><h4>Traffic by channel</h4><p>Share of 38.2K sessions</p></div><span class="btn ghost sm">View all</span></div>
+            <div style="display:flex;gap:18px;align-items:center;padding:12px 16px 14px;flex:1">
+              <div style="text-align:center"><div class="ring" style="--v:72"><span>72%</span></div><div style="font-size:11.5px;color:var(--text-secondary);margin-top:6px">of Q4 goal</div></div>
+              <div id="chanBars" style="flex:1;display:flex;flex-direction:column;gap:9px"></div>
+            </div>
+          </div>
+        </div>
+        <div style="display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:14px;min-height:0">
+          <div class="panel" style="overflow:hidden;display:flex;flex-direction:column">
+            <div class="panel-h" style="padding-bottom:10px"><div><h4>Top campaigns</h4></div>
+              <div class="pg" style="gap:4px"><span class="on" style="min-width:28px;height:28px">1</span><span style="min-width:28px;height:28px">2</span><span style="min-width:28px;height:28px">3</span><span style="min-width:28px;height:28px">›</span></div></div>
+            <table class="t mini-t" id="campTable"></table>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:10px;min-height:0" id="insightCol"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><b>FLEXI</b><span>04 · Showcase</span></div>
+</section>
+
+<!-- 33 SCREEN: AGENTIC AI PLATFORM ====================================== -->
+<section class="slide screen-slide" data-title="Screen · Agentic AI platform">
+  <div class="screen-head"><div><div class="eyebrow">Showcase · Screen 2 of 2 · Dark mode</div><h2 class="title">Agentic AI platform</h2></div>
+    <div style="display:flex;gap:8px"><span class="chip">Stepper · AI prompt input · Avatars · Toggle · Checkbox · Accordion · Tags · Alerts · Progress ring</span></div></div>
+  <div class="app" data-mode="dark">
+    <aside class="app-side">
+      <div class="logo"><i>F</i>Agentry</div>
+      <button class="btn primary sm" style="margin-bottom:10px"><span data-ic="plus"></span>New agent</button>
+      <div class="label side-label" style="padding-top:6px">Agents</div>
+      <div class="nav on"><span class="dot-i" style="background:var(--success)"></span>Research Analyst<span class="badge" style="width:22px;height:22px;background:var(--p-500);font-size:11px">3</span></div>
+      <div class="nav"><span class="dot-i" style="background:var(--success)"></span>Code Reviewer</div>
+      <div class="nav"><span class="dot-i" style="background:var(--warning)"></span>Support Triage<span class="badge" style="width:22px;height:22px;background:var(--warning);font-size:11px">1</span></div>
+      <div class="nav"><span class="dot-i" style="background:var(--n-400)"></span>Data Pipeline</div>
+      <div class="nav"><span class="dot-i" style="background:var(--error)"></span>Sales Outreach</div>
+      <div class="label side-label">Workspace</div>
+      <div class="nav"><span data-ic="play"></span>Runs</div>
+      <div class="nav"><span data-ic="plug"></span>Tools &amp; MCP</div>
+      <div class="nav"><span data-ic="book"></span>Knowledge</div>
+      <div class="nav"><span data-ic="shield"></span>Guardrails</div>
+      <div class="kb" style="margin-top:auto;padding:14px">
+        <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--text-secondary)"><span>Token budget</span><b style="color:var(--text-primary)">64%</b></div>
+        <div class="bar" style="margin-top:8px"><i style="width:64%"></i></div>
+      </div>
+    </aside>
+    <div class="app-main">
+      <div class="app-top">
+        <div><h3 style="display:flex;align-items:center;gap:10px">Research Analyst <span class="chip" style="background:color-mix(in srgb,var(--success) 18%,transparent);color:var(--success)"><span class="dot-i" style="background:var(--success)"></span>Running</span></h3><small style="font-family:var(--font-body);font-size:12px;color:var(--text-secondary)">Run #4821 · started 1m 42s ago · Reasoning model · Large</small></div>
+        <span style="flex:1"></span>
+        <div class="input" style="width:220px"><span data-ic="search"></span><span class="ph">Search runs…</span></div>
+        <button class="btn outline sm"><span data-ic="pause"></span>Pause</button>
+        <button class="btn gradient sm"><span data-ic="rocket"></span>Deploy</button>
+        <span class="av-stack"><span class="av s" style="--s:34px">JR</span><span class="av n" style="--s:34px">MS</span><span class="av" style="--s:34px">AK<span class="st"></span></span></span>
+      </div>
+      <div class="app-body" style="grid-template-columns:minmax(0,1fr) 330px">
+        <div class="panel" style="display:flex;flex-direction:column;overflow:hidden">
+          <div style="padding:16px 18px 14px;border-bottom:1px solid var(--border)" id="agentStepper"></div>
+          <div class="log" id="runLog"></div>
+          <div style="padding:0 18px 16px">
+            <div class="ai">
+              <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+                <span class="tag sm out"><span data-ic="doc"></span>Q3-market-report.pdf<span style="opacity:.7">✕</span></span>
+                <span class="tag sm out"><span data-ic="db"></span>sales_db.orders<span style="opacity:.7">✕</span></span>
+              </div>
+              <div style="font-size:14px;color:var(--text-placeholder);margin:12px 0">Ask the agent to refine, add a step or change tools…</div>
+              <div style="display:flex;align-items:center;gap:8px">
+                <span class="btn ghost sm" style="color:var(--text-secondary)"><span data-ic="clip"></span></span>
+                <span class="btn ghost sm" style="color:var(--text-secondary)"><span data-ic="plug"></span>Tools · 5</span>
+                <span class="btn ghost sm" style="color:var(--text-secondary)"><span data-ic="book"></span>Knowledge</span>
+                <span style="flex:1"></span>
+                <label style="display:flex;gap:8px;align-items:center;font-size:12px;color:var(--text-secondary)"><span class="tgl sm on"></span>Auto-approve read-only</label>
+                <button class="btn primary icon sm pill"><span data-ic="send"></span></button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;min-height:0">
+          <div class="panel" style="padding:16px">
+            <div style="display:flex;align-items:center;gap:16px">
+              <div class="ring" style="--v:60;width:84px;height:84px"><span style="width:68px;height:68px;font-size:16px">60%</span></div>
+              <div><div style="font-family:var(--font-heading);font-weight:700;font-size:15px;color:var(--text-primary)">Run progress</div>
+                <div style="font-size:12px;color:var(--text-secondary);margin-top:3px;line-height:1.5">Step 3 of 5 · Using tools<br>ETA about 1 minute</div></div>
+            </div>
+            <div class="stat3" style="margin-top:14px;padding-top:12px;border-top:1px solid var(--border)">
+              <div><b>14</b><span>Tool calls</span></div><div><b>38K</b><span>Tokens</span></div><div><b>$0.42</b><span>Cost</span></div></div>
+          </div>
+          <div class="toast tbar" style="--tone:var(--warning);flex-direction:column;gap:10px;padding-bottom:16px;background:var(--surface);border:1px solid var(--border)">
+            <div style="display:flex;gap:12px"><span class="ic" style="background:color-mix(in srgb,var(--warning) 20%,transparent);color:var(--warning)"><b>!</b></span>
+              <div><h5>Approval needed</h5><p>Agent wants to post a summary to <b style="color:var(--text-primary)">#growth-team</b> in Slack.</p></div></div>
+            <div style="display:flex;gap:8px;padding-left:38px"><button class="btn primary sm">Approve</button><button class="btn outline sm">Reject</button><button class="btn link sm" style="font-size:13px">Preview</button></div>
+          </div>
+          <div class="panel" style="padding:14px 16px">
+            <div class="label" style="margin-bottom:10px">Connected tools</div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+              <span class="tag sm sel"><span data-ic="globe"></span>Web search</span><span class="tag sm sel"><span data-ic="db"></span>Postgres</span>
+              <span class="tag sm sel"><span data-ic="chat"></span>Slack</span><span class="tag sm sel"><span data-ic="code"></span>GitHub</span>
+              <span class="tag sm out dis"><span data-ic="doc"></span>Drive</span><span class="tag sm out" style="border-style:dashed"><span data-ic="plus"></span>Add</span></div>
+          </div>
+          <div class="acc" style="border:1px solid var(--border);box-shadow:none">
+            <div class="h" style="padding:12px 16px;font-size:14px">▴ Guardrails</div>
+            <div style="padding:0 16px 14px;display:flex;flex-direction:column;gap:10px;font-family:var(--font-heading);font-size:13px;color:var(--text-body)" id="guardList"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><b>FLEXI</b><span>04 · Showcase</span></div>
 </section>
 
 <!-- 31 CLOSING ========================================================== -->
@@ -857,7 +1260,7 @@ document.getElementById('btnGrid').innerHTML=['','pill'].map(shape=>`<div class=
  document.getElementById('tagGrid').innerHTML=[["Default",""],["Selected","sel"],["Disabled","dis"],["Focused","focus"],["Hover",""],["Outline","out"],["Error","err"],["Outline · disabled","out dis"],["Outline · focused","out focus"],["Outline · brand","out"]].map(([n,c],i)=>
   `<span class="tag ${c}" ${i===9?'style="border-color:var(--p-300)"':''}>${pin}Label${x}</span><span class="tag ${c}" ${i===9?'style="border-color:var(--p-300)"':''}><i class="av"></i>Label${x}</span>`).join('');
  const T=[["var(--success)","Generated Successfully","Your changes have been saved successfully","✓"],["var(--warning)","Unable to Process","Unable to process the file at the moment","!"],["var(--error)","Upload Failed","There was an error while uploading the file","⊘"],["var(--info)","Heads up","A new version of the library is available","i"]];
- document.getElementById('toastCol').innerHTML=`<div class="label">Toasts · inline &amp; with status bar</div>`+
+ document.getElementById('toastCol').innerHTML=`<div class="label">Toast · then alerts with status bar</div>`+
   `<div class="toast" style="--tone:var(--success)"><span class="ic" style="background:color-mix(in srgb,var(--success) 20%,transparent);color:var(--success)"><b>✓</b></span><div><h5>Header Message</h5><p>This is a long line description of an information message that can wrap onto two lines.</p><a>Action Link</a></div><span style="margin-left:auto;color:var(--text-placeholder)">✕</span></div>`+
   T.map(([c,h,p,g])=>`<div class="toast tbar" style="--tone:${c};padding-bottom:16px"><span class="ic" style="background:color-mix(in srgb,${c} 20%,transparent);color:${c}"><b>${g}</b></span><div><h5>${h}</h5><p>${p}</p></div></div>`).join('');
 })();
@@ -867,7 +1270,7 @@ document.getElementById('btnGrid').innerHTML=['','pill'].map(shape=>`<div class=
  document.getElementById('stepperBox').innerHTML=[0,2,5].map(cur=>`<div class="stepper">${L.map((l,i)=>`<div class="step ${i<cur?'done':i===cur?'cur':''}"><span class="dot">${i<cur?ck:i+1}</span>${l}</div>`).join('')}</div>`).join('');})();
 
 /* ---------- inventory ---------- */
-document.getElementById('inventory').innerHTML=[["Buttons","7 variants · 2 shapes · 3 sizes · icon slots"],["Checkbox","Unchecked · checked · indeterminate · 3 sizes"],["Searchbar","Idle · typing · suggestions with sub-text"],["Input / Text field","Text · phone · currency · email · password · OTP"],["AI prompt input","Attachments · framework chips · device toggle"],["Calendar / Date picker","Month nav · single date · range"],["Dropdown","Multi-select · single · nested menu"],["File uploaders","Dropzone · uploading · success · modal"],["Badges","Count & icon · 3 sizes · 5 tones"],["Tags","Filled · outline · avatar · 10 states"],["Table","Header cells · text · numeric · actions"],["Tooltip","Simple · info · rich · 4 placements"],["Guided tour","Step counter · media · skip / next"],["Toasts","Inline · with status bar · 4 tones"],["Stepper","5 steps · current · done"],["Progress ring","0 · 50 · 100%"],["Modal","Media hero · announcement · confirm"],["Timeline views","Vertical, numbered, with dates"],["Kanban cards","Progress card · task card · column"],["Accordion","Collapsed · expanded"],["Cards","Learning path · content · profile · article"],["Breadcrumbs","Text · with icons"],["Drawer","Detail panel with stats & CTA"],["Paginations","Full · compact · page-size · minimal"]].map(([n,d],i)=>
+document.getElementById('inventory').innerHTML=[["Buttons","7 variants · 2 shapes · 3 sizes · icon slots"],["Checkbox","Unchecked · checked · indeterminate · 3 sizes"],["Toggle","Off · on · disabled · 3 sizes"],["Radio buttons","Selected · unselected · hover · disabled · 3 sizes"],["Searchbar","Idle · typing · suggestions with sub-text"],["Input / Text field","Text · phone · currency · email · password · OTP"],["AI prompt input","Attachments · tool chips · inline edit"],["Calendar / Date picker","Month view · range · year picker · field"],["Dropdown","Multi-select · single · nested menu"],["File uploaders","Dropzone · uploading · success · modal"],["Badges","Count & icon · 3 sizes · 5 tones"],["Avatars","5 sizes · status · count · group · with name"],["Tags","Filled · outline · avatar · 10 states"],["Table","Header · text · number · date · status · actions"],["Tooltip","Simple · info · rich · 4 placements"],["Guided tour","Step counter · media · skip / next"],["Toasts","Header · description · action link · close"],["Alerts","Status bar · 4 tones"],["Stepper","5 steps · current · done"],["Progress ring","0 · 50 · 100%"],["Modal","Media hero · announcement · confirm"],["Timeline views","Vertical, numbered, with dates"],["Kanban cards","Progress card · task card · column"],["Accordion","Collapsed · expanded"],["Cards","Learning path · content · article · profile"],["Breadcrumbs","Text · with icons"],["Drawer","Detail panel with stats & CTA"],["Sidebar","Expanded · collapsed · active item"],["Paginations","Full · compact · page-size · minimal"]].map(([n,d],i)=>
  `<div class="card" style="padding:16px 18px;display:flex;gap:14px;align-items:flex-start"><span style="font-family:var(--font-display);font-size:20px;color:var(--p-500);min-width:28px">${String(i+1).padStart(2,'0')}</span><div><div style="font-family:var(--font-heading);font-weight:700;font-size:15.5px;color:var(--text-primary)">${n}</div><div style="font-size:12.5px;color:var(--text-secondary);margin-top:3px;line-height:1.45">${d}</div></div></div>`).join('');
 
 /* ---------- QA ---------- */
@@ -883,6 +1286,177 @@ document.getElementById('qaList').innerHTML=[
  ["Naming","Typos: “Disaplay” (family token), “Developement” (drawer tag), “occure” (toast copy)."],
  ["Naming","Palette names differ between swatch pages (red, blue, yellow) and semantic tokens (Pink/P, Vivid aqua, Marigold). Pick one naming scheme."]
 ].map(([k,t])=>`<div class="card" style="padding:16px 18px;display:flex;gap:14px;align-items:flex-start"><span class="chip" style="background:color-mix(in srgb,var(--warning) 16%,transparent);color:var(--warning);font-weight:600;flex:none">${k}</span><span style="font-size:14px;line-height:1.5;color:var(--text-body)">${t}</span></div>`).join('');
+
+
+
+/* ---------- added components: toggle, radio, avatars, calendar, table cells, alerts, cards, sidebar ---------- */
+(function(){
+ /* toggle */
+ let h='<span></span>'+['Off','On','Disabled','Disabled on'].map(t=>`<span class="label" style="font-size:10.5px">${t}</span>`).join('');
+ [['sm','Small'],['','Medium'],['lg','Large']].forEach(([s,n])=>{h+=`<span style="font-size:12.5px;color:var(--text-secondary)">${n}</span><span class="tgl ${s}"></span><span class="tgl ${s} on"></span><span class="tgl ${s} dis"></span><span class="tgl ${s} on dis"></span>`});
+ document.getElementById('tglGrid').innerHTML=h;
+ document.getElementById('tglList').innerHTML=[['Email notifications',1],['Weekly digest',0],['Auto-save drafts',1]].map(([t,on])=>`<label style="display:flex;justify-content:space-between;align-items:center">${t}<span class="tgl ${on?'on':''}"></span></label>`).join('');
+ document.addEventListener('click',e=>{const t=e.target.closest('.tgl');if(t&&!t.classList.contains('dis'))t.classList.toggle('on')});
+ /* radio */
+ h='<span></span>'+['Default','Disabled','Hover'].map(t=>`<span class="label" style="font-size:10.5px;text-align:center">${t}</span>`).join('');
+ [['lg','Large'],['','Medium'],['sm','Small']].forEach(([s,n])=>[1,0].forEach(on=>{h+=`<span style="font-size:12.5px;color:var(--text-secondary)">${on?n:''}</span>`+['','dis','hover'].map(st=>`<span style="text-align:center"><span class="rad ${s} ${st} ${on?'on':''}"></span></span>`).join('')}));
+ document.getElementById('radGrid').innerHTML=h;
+ document.getElementById('radList').innerHTML=[['Monthly billing',1,''],['Annual billing',0,''],['Pay as you go',0,'dis'],['Enterprise',0,'']].map(([t,on,d])=>`<label style="display:flex;gap:10px;align-items:center;${d?'color:var(--text-disabled)':''}"><span class="rad ${on?'on':''} ${d}"></span>${t}</label>`).join('');
+ /* avatars */
+ document.getElementById('avSizes').innerHTML=[56,48,40,32,24].map((s,i)=>`<span class="av ${['','s','n','','s'][i]}" style="--s:${s}px">${['AK','JR','MS','PL','EV'][i]}</span>`).join('');
+ document.getElementById('avStates').innerHTML=`<span class="av" style="--s:48px">AK<span class="st"></span></span><span class="av s" style="--s:48px">JR<span class="st" style="background:var(--warning)"></span></span><span class="av n" style="--s:48px">MS<span class="ct">3</span></span>
+  <span class="av-stack"><span class="av" style="--s:40px">AK</span><span class="av s" style="--s:40px">JR</span><span class="av n" style="--s:40px">MS</span><span class="av" style="--s:40px;background:var(--surface-3);color:var(--text-secondary)">+5</span></span>`;
+ document.getElementById('avNames').innerHTML=[['AK','Aarav Kapoor','Online',40,'','var(--success)'],['JR','Jenifer Roy','Product designer',32,'s',''],['MS','Michael Scott','Away',24,'n','var(--warning)']].map(([i,n,r,s,c,st])=>
+  `<div style="display:flex;gap:12px;align-items:center;font-family:var(--font-heading)"><span class="av ${c}" style="--s:${s}px">${i}${st?`<span class="st" style="background:${st}"></span>`:''}</span><div><div style="font-size:11.5px;color:var(--text-secondary)">${r}</div><div style="font-size:14px;font-weight:700;color:var(--text-primary)">${n}</div></div></div>`).join('');
+ /* calendars */
+ const cal=(month,year,start,days,fn)=>{let g=['Mo','Tu','We','Th','Fr','Sa','Su'].map(d=>`<div class="w">${d}</div>`).join('');
+  const prev=31;for(let i=start-1;i>=0;i--)g+=`<div class="d mut"><i>${prev-i}</i></div>`;
+  for(let d=1;d<=days;d++)g+=`<div class="d ${fn(d)}"><i>${d}</i></div>`;
+  let n=1;while((start+days+n-1)%7)g+=`<div class="d mut"><i>${n++}</i></div>`;
+  return `<div class="cal-h"><b>${month}</b><span>${year}</span><span style="flex:1"></span><span class="navb">‹</span><span class="navb">›</span></div><div class="cal-g">${g}</div>`};
+ document.getElementById('cal1').innerHTML=cal('September','2024',6,30,d=>d===12?'sel':d===5?'today':'');
+ document.getElementById('cal2').innerHTML=cal('July','2023',5,31,d=>d===2?'sel rs':d===9?'sel re':(d>2&&d<9)?'rng':'');
+ document.getElementById('yearGrid').innerHTML=Array.from({length:12},(_,i)=>2014+i).map(y=>`<span style="padding:9px 0;border-radius:var(--radius-sm);${y===2020?'background:var(--p-500);color:#fff;font-weight:700':'color:var(--text-body);background:var(--surface-2)'}">${y}</span>`).join('');
+ /* table cells */
+ const ck='<svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+ const cb=on=>`<span class="cbx sm ${on?'filled':''}">${on?ck:''}</span>`;
+ const icons=s=>`<span style="display:flex;gap:8px;color:var(--text-secondary)">${s.map(i=>`<span data-ic="${i}"></span>`).join('')}</span>`;
+ document.getElementById('cellTable').innerHTML=`<tr><th><span style="display:flex;gap:8px;align-items:center">${cb(0)}Test case <span data-ic="sort"></span></span></th><th>Owner</th><th style="text-align:right">Runs</th><th>Updated</th><th>Signals</th><th>Access · R W X D</th><th>Actions</th></tr>`+
+  [[1,'Login with SSO','Aarav Kapoor','01 284','02/07/2023',['check','clock','clip','filter'],[1,1,0,0]],[0,'Checkout flow','Jenifer Roy','00 932','28/06/2023',['check','clip'],[1,1,1,0]],[0,'Password reset','Michael Scott','00 117','21/06/2023',['clock','filter'],[1,0,0,0]]].map(([s,n,o,r,d,sig,acc])=>
+  `<tr><td><span style="display:flex;gap:8px;align-items:center">${cb(s)}<b style="color:var(--text-primary);font-family:var(--font-heading);font-weight:600">${n}</b><span style="color:var(--text-placeholder);display:flex;gap:6px"><span data-ic="doc"></span><span data-ic="edit"></span></span></span></td>
+   <td><span style="display:flex;gap:8px;align-items:center"><span class="av ${s?'':'s'}" style="--s:26px;border:0">${o.split(' ').map(w=>w[0]).join('')}</span>${o}</span></td><td style="text-align:right"><code>${r}</code></td><td><code>${d}</code></td>
+   <td>${icons(sig)}</td><td><span style="display:flex;gap:8px">${acc.map(a=>`<span class="cbx sm ${a?'filled':''}" style="${a?'':'border-color:var(--p-300)'}">${a?ck:''}</span>`).join('')}</span></td>
+   <td><span style="display:flex;gap:6px">${['copy','upload','down','send'].map(i=>`<span class="icb"><span data-ic="${i}"></span></span>`).join('')}</span></td></tr>`).join('');
+ /* alerts */
+ document.getElementById('alertCol').innerHTML=[["var(--success)","✓","Generated successfully","Your changes have been saved."],["var(--warning)","!","Unable to process","We can't process the file right now."],["var(--error)","⊘","Upload failed","There was an error while uploading the file."],["var(--info)","i","Update available","A new version of the library is ready."]].map(([c,g,t,p])=>
+  `<div class="toast tbar" style="--tone:${c};padding-bottom:18px"><span class="ic" style="background:color-mix(in srgb,${c} 20%,transparent);color:${c}"><b>${g}</b></span><div><h5>${t}</h5><p>${p}</p></div></div>`).join('');
+ /* sidebar */
+ const items=[['grid','Dashboard'],['chart','Requirement analyser'],['shield','Test scenarios'],['plus','Test cases'],['doc','Automation scripts'],['plug','Conversion'],['gear','Test optimisation'],['db','Data management'],['clock','Request history'],['chat','Ask me']];
+ document.getElementById('sbarFull').innerHTML=items.map(([i,n],k)=>`<div class="it ${k?'':'on'}"><span data-ic="${i}"></span>${n}</div>`).join('');
+ document.getElementById('sbarMini').innerHTML=items.map(([i],k)=>`<div class="it ${k?'':'on'}"><span data-ic="${i}"></span></div>`).join('');
+ /* network art for card images */
+ const net=`<svg viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%;opacity:.55"><g stroke="#fff" stroke-width=".4" fill="none"><path d="M60 40 100 18l40 22-10 40-30 14-30-14Z"/><path d="M60 40l40 30 40-30M100 18v52M70 80l30-10 30 10"/></g><g fill="#fff"><circle cx="60" cy="40" r="1.6"/><circle cx="100" cy="18" r="1.6"/><circle cx="140" cy="40" r="1.6"/><circle cx="100" cy="70" r="1.6"/><circle cx="70" cy="80" r="1.6"/><circle cx="130" cy="80" r="1.6"/></g></svg>`;
+ document.querySelectorAll('.hero-img').forEach(e=>e.innerHTML=net);
+})();
+
+/* =====================================================================
+   SHOWCASE SCREENS
+   ===================================================================== */
+(function(){
+ const P=(d,extra='')=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" ${extra}>${d}</svg>`;
+ const ICONS={
+  grid:'<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
+  chart:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c1.8.7 3 2.5 3.5 5.2"/>',
+  flag:'<path d="M5 21V4h11l-2 4 2 4H5"/>',
+  coin:'<circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v12"/>',
+  doc:'<path d="M14 3H6v18h12V7z"/><path d="M14 3v4h4M9 13h6M9 17h6"/>',
+  gear:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.9 4.9 7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/>',
+  search:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>',
+  cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  down:'<path d="M12 4v12M6 11l6 6 6-6M4 21h16"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>',
+  play:'<path d="M7 4v16l13-8z"/>',
+  pause:'<path d="M8 5v14M16 5v14"/>',
+  plug:'<path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0zM12 18v4"/>',
+  book:'<path d="M4 4h6a3 3 0 0 1 3 3v14a2 2 0 0 0-2-2H4zM20 4h-6a3 3 0 0 0-3 3"/><path d="M20 4v15h-7"/>',
+  shield:'<path d="M12 3 4 6v6c0 5 3.4 8 8 9 4.6-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
+  rocket:'<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2M9 15l-3-3c1.5-5 5.5-9 13-9 0 7.5-4 11.5-9 13z"/><circle cx="15" cy="9" r="1.5"/>',
+  clip:'<path d="m20 11-8.5 8.5a5 5 0 0 1-7-7L13 4a3.3 3.3 0 0 1 4.7 4.7L9.3 17a1.7 1.7 0 0 1-2.3-2.3l7.6-7.6"/>',
+  send:'<path d="M4 12 20 4l-6 16-3-7z"/>',
+  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9s1-6.5 3.5-9z"/>',
+  db:'<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+  chat:'<path d="M4 5h16v11H9l-5 4z"/>',
+  code:'<path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>',
+  check:'<path d="m5 12.5 4.5 4.5L19 7"/>',
+  eye:'<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  heart:'<path d="M12 20s-8-4.6-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15.4 12 20 12 20z"/>',
+  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',
+  copy:'<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"/>',
+  share:'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>',
+  sort:'<path d="M8 4v16M4 8l4-4 4 4M16 20V4M12 16l4 4 4-4"/>',
+  edit:'<path d="M4 20h4L19 9l-4-4L4 16z"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  filter:'<path d="M3 4h18l-7 9v7l-4-2v-5z"/>',
+  upload:'<path d="M12 20V8M6 13l6-6 6 6M4 3h16"/>'
+ };
+ document.querySelectorAll('[data-ic]').forEach(e=>{e.outerHTML=P(ICONS[e.dataset.ic],'style="width:16px;height:16px;flex:none"')});
+ document.querySelectorAll('.nav > svg').forEach(s=>{s.style.width='18px';s.style.height='18px'});
+
+ /* ---- KPI tiles ---- */
+ const spark=(v,col)=>{const mx=Math.max(...v),mn=Math.min(...v);const pts=v.map((y,i)=>`${(i/(v.length-1)*92+2).toFixed(1)},${(36-(y-mn)/(mx-mn||1)*30).toFixed(1)}`).join(' ');
+  return `<svg viewBox="0 0 96 40"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="${pts.split(' ').pop().split(',')[0]}" cy="${pts.split(' ').pop().split(',')[1]}" r="3" fill="${col}" stroke="var(--surface)" stroke-width="2"/></svg>`};
+ const K=[["Revenue","$482.6K","+12.4%",true,[30,34,33,38,41,40,46,49]],["Active users","38,214","+8.1%",true,[22,24,23,27,26,29,31,33]],["Conversion rate","3.82%","+0.6 pt",true,[3.1,3.2,3.4,3.3,3.5,3.6,3.7,3.82]],["Avg. session","4m 12s","−3.2%",false,[4.6,4.5,4.6,4.4,4.4,4.3,4.25,4.2]]];
+ document.getElementById('kpiRow').innerHTML=K.map(([l,v,d,up,s])=>`<div class="panel kpi-tile"><div class="label" style="grid-column:1/3">${l}</div><div class="v">${v}</div>${spark(s,'var(--p-500)')}<div class="delta" style="color:${up?'var(--success)':'var(--error)'}">${up?'▲':'▼'} ${d}<span>vs last month</span></div></div>`).join('');
+
+ /* ---- Revenue chart (2 series, one axis, hover crosshair) ---- */
+ const M=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+ const A=[212,238,251,247,276,301,322,318,347,372,401,428],B=[180,192,205,214,220,236,248,255,262,281,290,305];
+ const _rc=document.getElementById('revChart');const W=Math.max(400,_rc.clientWidth-20),H=Math.max(160,_rc.clientHeight-10),L=44,R=12,T=10,Bm=26,max=450;
+ const x=i=>L+i*(W-L-R)/11,y=v=>T+(1-v/max)*(H-T-Bm);
+ const smooth=a=>{let d=`M${x(0)},${y(a[0])}`;for(let i=0;i<a.length-1;i++){const p0=a[i-1]??a[i],p1=a[i],p2=a[i+1],p3=a[i+2]??a[i+1];
+  const c1x=x(i)+(x(i+1)-x(i-1<0?0:i-1))/6,c1y=y(p1)+(y(p2)-y(p0))/6,c2x=x(i+1)-(x(i+2>11?11:i+2)-x(i))/6,c2y=y(p2)-(y(p3)-y(p1))/6;d+=` C${c1x},${c1y} ${c2x},${c2y} ${x(i+1)},${y(p2)}`}return d};
+ let g='';[0,150,300,450].forEach(v=>{g+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--border)" ${v?'stroke-dasharray="3 4"':''}/><text x="${L-8}" y="${y(v)+4}" text-anchor="end" style="font:11px Inter,sans-serif;fill:var(--text-placeholder)">${v?'$'+v+'K':'0'}</text>`});
+ M.forEach((m,i)=>g+=`<text x="${x(i)}" y="${H-6}" text-anchor="middle" style="font:11px Inter,sans-serif;fill:var(--text-placeholder)">${m}</text>`);
+ const sA=smooth(A);
+ document.getElementById('revChart').innerHTML=`<svg viewBox="0 0 ${W} ${H}" style="width:${W}px;height:${H}px;display:block;overflow:visible">
+  <defs><linearGradient id="revFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--p-500);stop-opacity:.22"/><stop offset="1" style="stop-color:var(--p-500);stop-opacity:0"/></linearGradient></defs>
+  ${g}<path d="${sA} L${x(11)},${y(0)} L${x(0)},${y(0)}Z" fill="url(#revFill)"/>
+  <path d="${smooth(B)}" fill="none" stroke="var(--s-500)" stroke-width="2" stroke-dasharray="5 4" vector-effect="non-scaling-stroke"/>
+  <path d="${sA}" fill="none" stroke="var(--p-500)" stroke-width="2" vector-effect="non-scaling-stroke"/>
+  <line id="xhair" y1="${T}" y2="${H-Bm}" stroke="var(--text-placeholder)" stroke-dasharray="2 3" opacity="0"/>
+  <circle id="hA" r="4.5" fill="var(--p-500)" stroke="var(--surface)" stroke-width="2" opacity="0"/><circle id="hB" r="4.5" fill="var(--s-500)" stroke="var(--surface)" stroke-width="2" opacity="0"/>
+  <text x="${x(11)-4}" y="${y(A[11])-10}" text-anchor="end" style="font:600 12px Mulish,sans-serif;fill:var(--text-primary)">$428K</text>
+  <rect id="hit" x="${L}" y="0" width="${W-L-R}" height="${H}" fill="transparent"/></svg><div class="tip b" id="revTip"></div>`;
+ const svg=document.querySelector('#revChart svg'),tip=document.getElementById('revTip'),wrap=document.getElementById('revChart');
+ const hide=()=>{['xhair','hA','hB'].forEach(id=>svg.getElementById(id).setAttribute('opacity',0));tip.style.opacity=0};
+ svg.getElementById('hit').addEventListener('mousemove',ev=>{const pt=svg.createSVGPoint();pt.x=ev.clientX;pt.y=ev.clientY;const p=pt.matrixTransform(svg.getScreenCTM().inverse());
+  const i=Math.max(0,Math.min(11,Math.round((p.x-L)/((W-L-R)/11))));
+  const xh=svg.getElementById('xhair');xh.setAttribute('x1',x(i));xh.setAttribute('x2',x(i));xh.setAttribute('opacity',1);
+  [['hA',A],['hB',B]].forEach(([id,a])=>{const c=svg.getElementById(id);c.setAttribute('cx',x(i));c.setAttribute('cy',y(a[i]));c.setAttribute('opacity',1)});
+  const sx=1,sy=1;
+  tip.innerHTML=`<b>${M[i]} 2026</b><span style="display:flex;gap:6px;align-items:center"><i class="dot-i" style="background:var(--p-500)"></i>2026 · $${A[i]}K</span><span style="display:flex;gap:6px;align-items:center"><i class="dot-i" style="background:var(--s-500)"></i>2025 · $${B[i]}K</span>`;
+  tip.style.left=(svg.offsetLeft+x(i)*sx)+'px';tip.style.top=(svg.offsetTop+y(A[i])*sy-12)+'px';tip.style.opacity=1});
+ svg.getElementById('hit').addEventListener('mouseleave',hide);
+
+ /* ---- Channel bars (single hue = magnitude) ---- */
+ document.getElementById('chanBars').innerHTML=[["Organic search",42],["Paid social",28],["Referral",18],["Email",12]].map(([n,v])=>
+  `<div><div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:5px"><span style="color:var(--text-body)">${n}</span><b style="color:var(--text-primary);font-weight:600">${v}%</b></div><div class="bar"><i style="width:${v/42*100}%"></i></div></div>`).join('');
+
+ /* ---- Campaign table ---- */
+ const st={Active:'sel',Paused:'out','Over budget':'err'};
+ document.getElementById('campTable').innerHTML=`<tr><th>Campaign</th><th>Channel</th><th style="text-align:right">Spend</th><th style="text-align:right">Conv.</th><th style="width:150px">Budget used</th><th>Status</th></tr>`+
+  [["Winter launch","Paid social","$18,240","4.6%",82,"Active"],["Brand search Q4","Search","$12,905","6.1%",64,"Active"],["Partner webinar","Referral","$4,380","3.2%",100,"Over budget"],["Re-engage 90d","Email","$1,120","2.4%",35,"Paused"]].map(([n,c,s,cv,b,stt])=>
+  `<tr><td><b style="color:var(--text-primary);font-weight:600;font-family:var(--font-heading)">${n}</b></td><td>${c}</td><td style="text-align:right"><code>${s}</code></td><td style="text-align:right"><code>${cv}</code></td>
+   <td><div style="display:flex;align-items:center;gap:8px"><div class="bar" style="flex:1"><i style="width:${b}%;${b>=100?'background:var(--error)':''}"></i></div><span style="font-size:12px;color:var(--text-secondary);min-width:30px">${b}%</span></div></td>
+   <td><span class="tag sm ${st[stt]}" style="height:24px">${stt}</span></td></tr>`).join('');
+
+ /* ---- Insights (toasts) ---- */
+ document.getElementById('insightCol').innerHTML=`<div class="label" style="padding:2px 2px 0">Insights</div>`+
+  [["var(--success)","✓","Conversion up 12.4%","Winter launch is beating its target by 0.8 pt."],["var(--warning)","!","Ad spend near cap","Paid social will hit its monthly budget in 3 days."],["var(--info)","i","Weekly report ready","Shared with 6 people in Growth."]].map(([c,g,h,p])=>
+  `<div class="toast tbar" style="--tone:${c};padding:12px 14px 14px;border:1px solid var(--border);box-shadow:var(--elev-1)"><span class="ic" style="background:color-mix(in srgb,${c} 20%,transparent);color:${c}"><b>${g}</b></span><div><h5 style="font-size:13.5px">${h}</h5><p style="font-size:12.5px">${p}</p></div></div>`).join('');
+
+ /* ---- Agent stepper ---- */
+ const SL=["Understand","Plan","Use tools","Review","Deliver"],ck=`<svg viewBox="0 0 14 14"><path d="m3 7.5 2.5 2.5L11 4.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+ document.getElementById('agentStepper').innerHTML=`<div class="stepper">${SL.map((l,i)=>`<div class="step ${i<2?'done':i===2?'cur':''}"><span class="dot">${i<2?ck:i+1}</span>${l}</div>`).join('')}</div>`;
+
+ /* ---- Run log ---- */
+ const cbx=(on)=>`<span class="cbx sm ${on?'filled':''}">${on?'<svg viewBox="0 0 12 12"><path d="M2 6.5 5 9l5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>':''}</span>`;
+ const tool=(fn,arg,ms,ok)=>`<div class="tool"><span class="mono">${fn}</span><span style="color:var(--text-secondary);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1">${arg}</span><span class="chip" style="height:20px;font-size:11px;${ok?'background:color-mix(in srgb,var(--success) 18%,transparent);color:var(--success)':'background:color-mix(in srgb,var(--p-500) 18%,transparent);color:var(--p-300)'}">${ok?'✓ '+ms:'running…'}</span></div>`;
+ document.getElementById('runLog').innerHTML=
+  `<div class="msg" style="margin-top:12px"><span class="av n" style="--s:32px;border:0">AK</span><div class="bubble"><b>Aarav</b> · 1m 42s ago<br>Compare our Q3 sales with the market report and post the three biggest gaps to #growth-team.</div></div>
+   <div class="msg"><span class="who" style="background:linear-gradient(135deg,var(--p-500),var(--s-500))">AI</span><div class="bubble" style="flex:1;min-width:0"><b>Research Analyst</b> · Plan
+     <div style="display:grid;grid-template-columns:1fr 1fr;gap:7px 16px;margin:8px 0 10px">
+       ${[["Read Q3-market-report.pdf",1],["Query sales_db.orders by segment",1],["Match segments to market share",0],["Rank gaps and draft summary",0]].map(([t,d])=>`<label style="display:flex;gap:8px;align-items:center;${d?'color:var(--text-secondary)':''}">${cbx(d)}${t}</label>`).join('')}</div>
+     <div style="display:flex;flex-direction:column;gap:6px">
+       ${tool('pdf.read','Q3-market-report.pdf · 42 pages','1.8s',1)}
+       ${tool('sql.query','SELECT segment, SUM(revenue) FROM orders WHERE quarter = \'Q3\' GROUP BY 1','640ms',1)}
+       ${tool('web.search','"mid-market SaaS share Q3 2026"','',0)}</div>
+     <p style="margin-top:10px">Early read: <b>mid-market</b> grew 9% while the market grew 14%, the widest gap so far. Checking enterprise and SMB next<span class="caret"></span></p></div></div>`;
+
+ /* ---- Guardrails ---- */
+ document.getElementById('guardList').innerHTML=[["Ask before sending messages",1],["Read-only database access",1],["Block external file uploads",1],["Allow code execution",0]].map(([t,on])=>`<label style="display:flex;justify-content:space-between;align-items:center">${t}<span class="tgl ${on?'on':''}"></span></label>`).join('');
+})();
 
 /* =====================================================================
    THEME ENGINE
@@ -904,7 +1478,7 @@ document.querySelectorAll('[data-apply]').forEach(c=>c.onclick=()=>applyTheme(c.
    ===================================================================== */
 const slides=[...document.querySelectorAll('#deck > .slide')];
 slides.forEach((sl,i)=>{const w=document.createElement('div');w.className='wrap';w.id='slide-'+(i+1);sl.parentNode.insertBefore(w,sl);w.appendChild(sl)});
-document.getElementById('toc').innerHTML=[["01","Overview","System at a glance, token architecture",2],["02","Colour","Themes, palettes, feedback, modes, semantics",5],["02","Typography","Typefaces, scales and tokens",13],["02","Tokens","Spacing, radius, elevation, motion, layout",17],["03","Components","Buttons, inputs, selection, feedback",20],["03","Patterns","Progress, navigation, containers",26],["03","Inventory","All 24 component families",28],["—","Appendix","Library health check",29]].map(([n,t,d,i])=>
+document.getElementById('toc').innerHTML=[["01","Overview","System at a glance, token architecture",2],["02","Colour","Themes, palettes, feedback, modes, semantics",5],["02","Typography","Typefaces, scales and tokens",13],["02","Tokens","Spacing, radius, elevation, motion, layout",17],["03","Components","Buttons, inputs, selection, feedback",20],["03","Patterns","Progress, navigation, containers",26],["03","Inventory","All 29 component families",32],["—","Appendix","Library health check",33]].map(([n,t,d,i])=>
  `<div class="card" data-go="${i}" style="padding:22px;cursor:pointer;display:flex;flex-direction:column;gap:10px;min-height:150px"><span style="font-family:var(--font-display);font-size:15px;color:var(--p-500)">${n}</span><span style="font-family:var(--font-display);font-size:30px;color:var(--text-primary)">${t}</span><span style="font-size:14px;color:var(--text-secondary);margin-top:auto">${d}</span></div>`).join('');
 document.querySelectorAll('[data-go]').forEach(e=>e.onclick=()=>document.getElementById('slide-'+(+e.dataset.go+1)).scrollIntoView({block:'start'}));
 function fit(){document.querySelectorAll('.wrap').forEach(w=>{w.firstElementChild.style.transform=`scale(${w.clientWidth/1600})`})}

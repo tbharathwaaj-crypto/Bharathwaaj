@@ -555,7 +555,7 @@ const VAudio = (() => {
 
   /* ======================= ambient soundtrack (recorded) ======================= */
   // "The Mountain - Concentration / Peace" (seamless loop), played at +5 dB
-  const TRACK_DB = 16;
+  const TRACK_DB = 4;
   const T = { g: null, el: null };
   function buildTrack() {
     T.g = ctx.createGain(); T.g.gain.value = 0; T.g.connect(master);

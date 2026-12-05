@@ -346,6 +346,56 @@ html{scroll-padding-top:112px}
 /* gradient stroke around Startwise row */
 .table-wrap{position:relative}
 .us-ring{position:absolute;pointer-events:none;z-index:2;padding:2px;border-radius:0 0 var(--r-lg) var(--r-lg);background:linear-gradient(90deg,#7c3aed,#4f6bff 55%,#22d3ee);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+
+/* IA tree v2 */
+.ia2{padding:36px 28px 40px}
+.ia2-scroll{overflow-x:auto}
+.ia2-in{min-width:1060px}
+.t-top{display:flex;flex-direction:column;align-items:center}
+.n1{display:inline-flex;align-items:center;padding:12px 24px;border-radius:12px;font:600 14.5px var(--sans);background:#fff;border:1.5px solid #c9bdf3;color:#3a2a6b;white-space:nowrap;box-shadow:0 4px 14px -8px rgba(80,40,160,.3)}
+.n1.root{background:#fde3c8;border-color:#f0a35c;color:#6b3a10}
+.n1.home{background:linear-gradient(135deg,#7c3aed,#5b6cff);border-color:transparent;color:#fff;font-size:15.5px;padding:14px 30px}
+.n1.ghost{background:#f4f1fc}
+.hc{display:block;width:44px;height:2px;background:#9b87e6;position:relative;flex:none}
+.hc::after{content:"";position:absolute;right:-1px;top:-4px;border-left:8px solid #9b87e6;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.t-chain,.t-br{display:flex;align-items:center}
+.vc{display:block;width:2px;height:26px;background:#9b87e6}
+.vc.long{height:34px}
+.t-split{display:flex;gap:56px;position:relative;padding-top:26px}
+.t-split>.t-br{position:relative}
+.t-split>.t-br::before{content:"";position:absolute;top:-26px;left:50%;width:2px;height:26px;background:#9b87e6}
+.t-split>.t-br::after{content:"";position:absolute;top:-26px;height:2px;background:#9b87e6}
+.t-split>.t-br:first-child::after{left:50%;right:-28px}
+.t-split>.t-br:last-child::after{left:-28px;right:50%}
+.t-tag{font:600 11px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--violet-600);background:#efeafd;border-radius:99px;padding:6px 14px}
+.t-cols{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;position:relative;padding-top:34px}
+.t-cols::before{content:"";position:absolute;top:17px;left:calc((100% - 70px)/12);right:calc((100% - 70px)/12);height:2px;background:#9b87e6}
+.t-cols::after{content:"";position:absolute;top:-2px;left:calc(50% - 1px);width:2px;height:19px;background:#9b87e6}
+.t-col{position:relative;display:flex;flex-direction:column;gap:14px;background:#faf8ff;border:1px solid #e4dcfa;border-radius:16px;padding:16px 14px 18px}
+.t-col::before{content:"";position:absolute;top:-17px;left:50%;width:2px;height:17px;background:#9b87e6}
+.n2{display:flex;align-items:center;gap:9px;padding:11px 14px;border-radius:11px;background:#e4dafd;color:#2e1f5e;font:700 14px var(--sans)}
+.n2 em{font:700 11px var(--sans);font-style:normal;width:22px;height:22px;border-radius:50%;background:#7c3aed;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:none}
+.grp b,.seq b{display:block;font:600 10.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 7px 2px}
+.grp ul{list-style:none;margin:0;padding:0 0 0 14px;border-left:2px solid #cdbff5;display:flex;flex-direction:column;gap:7px}
+.grp li{position:relative}
+.grp li::before{content:"";position:absolute;left:-14px;top:50%;width:12px;height:2px;background:#cdbff5}
+.n3{display:block;padding:8px 11px;border-radius:8px;background:#d9e8fc;color:#24344d;font:500 12.5px/1.3 var(--sans)}
+.seq{display:flex;flex-direction:column;align-items:stretch;gap:0;padding-top:4px;border-top:1px dashed #d6cdf2}
+.seq b{margin-top:8px}
+.dn{display:block;width:2px;height:16px;background:#9b87e6;margin:0 auto;position:relative}
+.dn::after{content:"";position:absolute;left:-4px;bottom:-1px;border-top:7px solid #9b87e6;border-left:5px solid transparent;border-right:5px solid transparent}
+.seq .n3{background:#e8f1fd}
+
+/* user flow v2 */
+.flwrap{overflow-x:auto}.flsvg{display:block;width:100%;min-width:980px;height:auto}
+.ft{font:500 12.5px var(--sans);fill:#1f2a44}.ft.st{font-weight:700;font-size:13.5px}
+.fl-ln{fill:none;stroke:#6b5bb0;stroke-width:2;stroke-linejoin:round}.fl-ln.dsh{stroke:#b7a9e8;stroke-dasharray:5 5}
+.fl-start{fill:#d3f3d6;stroke:#3fae52;stroke-width:2}.fl-end{fill:#fbd5d2;stroke:#e2584e;stroke-width:2}
+.fl-proc{fill:#d8e9fc;stroke:#4b9be8;stroke-width:1.8}.fl-stage{fill:#7c3aed;stroke:#5b21b6;stroke-width:1.8}
+.ft.ws{fill:#fff}
+.fl-io{fill:#efe9fd;stroke:#9b7fe6;stroke-width:1.6}.fl-dec{fill:#fde9c8;stroke:#f0a44a;stroke-width:2}
+.fl-dot{fill:#6b5bb0}.fl-lb{fill:#fff;stroke:#e2dcf5}.fl-lt{font:700 11px var(--sans);fill:#6b5bb0;text-transform:uppercase;letter-spacing:.04em}
+.fl-legend{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin-bottom:22px;font:500 12.5px var(--sans);color:var(--muted)}.lgi{display:inline-flex;align-items:center;gap:8px}
 </style>
 </head>
 <body>
@@ -474,13 +524,19 @@ html{scroll-padding-top:112px}
 <section id="architecture">
   <div class="wrap">
     <div class="head center reveal"><div class="eyebrow">Structure</div><h2 class="title">Information Architecture</h2></div>
-    <div class="ia glass reveal" style="padding:40px">
-      <div class="ia-top">
-        <span class="node root">Login</span><span class="arrow-d"></span><span class="node mod">Home Screen</span><span class="arrow-d"></span>
-        <div class="ia-branch"><span class="node">Fill Details</span><span class="ar">←</span><span class="node">Create new with prompt</span><span style="width:60px"></span><span class="node">History</span></div>
+    <div class="ia2 glass reveal" id="ia2"><div class="ia2-scroll"><div class="ia2-in">
+      <div class="t-top">
+        <div class="t-chain"><span class="n1 root">Login</span><i class="hc"></i><span class="n1 home">Home Screen</span></div>
+        <i class="vc"></i>
+        <div class="t-split">
+          <div class="t-br"><span class="n1">Create new with prompt</span><i class="hc"></i><span class="n1">Fill Details</span></div>
+          <div class="t-br"><span class="n1 ghost">History</span></div>
+        </div>
+        <i class="vc long"></i>
+        <span class="t-tag">Project plan, six stages</span>
       </div>
-      <div id="iaRows"></div>
-    </div>
+      <div class="t-cols" id="iaCols"></div>
+    </div></div></div>
   </div>
 </section>
 
@@ -488,17 +544,7 @@ html{scroll-padding-top:112px}
 <section style="padding-top:40px">
   <div class="wrap">
     <div class="head center reveal"><div class="eyebrow">Structure</div><h2 class="title">User Flow</h2></div>
-    <div class="glass reveal" style="padding:40px">
-      <div class="fl-start">
-        <span class="fn term">Launch Startwise Studio</span><span class="ar">→</span><span class="fn step">Home</span><span class="ar">→</span><span class="fn dec">Have previous projects?</span><span class="ar">— yes →</span><span class="fn step">Recent Creation</span><span class="ar">→</span><span class="fn act">Select Project</span>
-      </div>
-      <div class="fl-start" style="margin-top:-18px"><span class="ar">no ↓</span><span class="fn step">Generate New</span><span class="ar">→</span><span class="fn act">Fill Details</span><span class="ar">↓ both paths continue to Understanding</span></div>
-      <div class="flow" id="flow"></div>
-      <div class="fl-end">
-        <div class="card"><h5>Finish</h5><span class="fn step">Analyse summary</span><span class="ar">→</span><span class="fn term">Close</span></div>
-        <div class="card"><h5>Export to Jira</h5><span class="fn act">Create Jira epics</span><span class="ar">→</span><span class="fn act">Create</span><span class="ar">→</span><span class="fn act">View created epics in Jira</span><span class="ar">→</span><span class="fn dec">New?</span><span class="ar">yes →</span><span class="fn act">Sign up</span><span class="ar">→</span><span class="fn term">Redirects to Jira site</span><span class="ar" style="width:100%;font-size:13px">(no → redirects to Jira site directly · Close available at every step)</span></div>
-      </div>
-    </div>
+    <div class="glass reveal" style="padding:36px 28px"><div class="fl-legend"><span class="lgi"><svg width="34" height="20" viewBox="0 0 34 20"><rect x="1" y="2" width="32" height="16" rx="8" class="fl-start"/></svg>Start</span><span class="lgi"><svg width="34" height="20" viewBox="0 0 34 20"><rect x="1" y="2" width="32" height="16" rx="8" class="fl-end"/></svg>End</span><span class="lgi"><svg width="34" height="20" viewBox="0 0 34 20"><rect x="1" y="2" width="32" height="16" rx="4" class="fl-proc"/></svg>Screen / process</span><span class="lgi"><svg width="34" height="20" viewBox="0 0 34 20"><rect x="1" y="2" width="32" height="16" rx="5" class="fl-stage"/></svg>Core stage</span><span class="lgi"><svg width="34" height="20" viewBox="0 0 34 20"><polygon points="6,2 33,2 28,18 1,18" class="fl-io"/></svg>User action</span><span class="lgi"><svg width="34" height="20" viewBox="0 0 34 20"><polygon points="17,1 33,10 17,19 1,10" class="fl-dec"/></svg>Decision</span></div><div class="flwrap"><svg viewBox="0 0 1200 1010" class="flsvg" role="img" aria-label="User flow diagram"><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6b5bb0"/></marker></defs><path d="M175,70 H236" class="fl-ln" marker-end="url(#ah)"/><path d="M364,70 H420" class="fl-ln" marker-end="url(#ah)"/><path d="M610,70 H686" class="fl-ln" marker-end="url(#ah)"/><rect x="631.5" y="60" width="33" height="20" rx="10" class="fl-lb"/><text x="648" y="70" class="fl-lt" text-anchor="middle" dominant-baseline="central">yes</text><path d="M854,70 H896" class="fl-ln" marker-end="url(#ah)"/><path d="M520,120 V188" class="fl-ln" marker-end="url(#ah)"/><rect x="507.0" y="144" width="26" height="20" rx="10" class="fl-lb"/><text x="520" y="154" class="fl-lt" text-anchor="middle" dominant-baseline="central">no</text><path d="M604,215 H686" class="fl-ln" marker-end="url(#ah)"/><path d="M980,97 V290 H100 V322" class="fl-ln" marker-end="url(#ah)"/><path d="M770,242 V290" class="fl-ln"/><circle cx="770" cy="290" r="4.5" class="fl-dot"/><path d="M185,350 H245" class="fl-ln" marker-end="url(#ah)"/><path d="M415,350 H475" class="fl-ln" marker-end="url(#ah)"/><path d="M645,350 H705" class="fl-ln" marker-end="url(#ah)"/><path d="M875,350 H935" class="fl-ln" marker-end="url(#ah)"/><path d="M100,378 V603" class="fl-ln dsh"/><path d="M330,378 V603" class="fl-ln dsh"/><path d="M560,378 V603" class="fl-ln dsh"/><path d="M790,378 V541" class="fl-ln dsh"/><path d="M1020,378 V603" class="fl-ln dsh"/><path d="M1105,350 H1150 V740 H1102" class="fl-ln" marker-end="url(#ah)"/><path d="M936,740 H890" class="fl-ln" marker-end="url(#ah)"/><path d="M710,740 H644" class="fl-ln" marker-end="url(#ah)"/><rect x="660.5" y="730" width="33" height="20" rx="10" class="fl-lb"/><text x="677" y="740" class="fl-lt" text-anchor="middle" dominant-baseline="central">yes</text><path d="M476,740 H414" class="fl-ln" marker-end="url(#ah)"/><path d="M246,740 H184" class="fl-ln" marker-end="url(#ah)"/><path d="M100,768 V850" class="fl-ln" marker-end="url(#ah)"/><path d="M800,790 V872" class="fl-ln" marker-end="url(#ah)"/><rect x="787.0" y="822" width="26" height="20" rx="10" class="fl-lb"/><text x="800" y="832" class="fl-lt" text-anchor="middle" dominant-baseline="central">no</text><path d="M185,900 H246" class="fl-ln" marker-end="url(#ah)"/><rect x="199.5" y="890" width="33" height="20" rx="10" class="fl-lb"/><text x="216" y="900" class="fl-lt" text-anchor="middle" dominant-baseline="central">yes</text><path d="M414,900 H476" class="fl-ln" marker-end="url(#ah)"/><path d="M644,900 H725" class="fl-ln" marker-end="url(#ah)"/><path d="M100,950 V985 H560 V928" class="fl-ln" marker-end="url(#ah)"/><rect x="317.0" y="975" width="26" height="20" rx="10" class="fl-lb"/><text x="330" y="985" class="fl-lt" text-anchor="middle" dominant-baseline="central">no</text><rect x="25.0" y="42.0" width="150" height="56" rx="28.0" class="fl-start"/><text x="100" y="62.5" class="ft st" text-anchor="middle" dominant-baseline="central">Launch Startwise</text><text x="100" y="77.5" class="ft st" text-anchor="middle" dominant-baseline="central">Studio</text><rect x="236.0" y="43.0" width="128" height="54" rx="9" class="fl-proc"/><text x="300" y="70.0" class="ft" text-anchor="middle" dominant-baseline="central">Home</text><polygon points="520,20.0 610.0,70 520,120.0 430.0,70" class="fl-dec"/><text x="520" y="62.5" class="ft" text-anchor="middle" dominant-baseline="central">Have previous</text><text x="520" y="77.5" class="ft" text-anchor="middle" dominant-baseline="central">projects?</text><rect x="686.0" y="43.0" width="168" height="54" rx="9" class="fl-proc"/><text x="770" y="70.0" class="ft" text-anchor="middle" dominant-baseline="central">Recent creation</text><polygon points="910.0,43.0 1064.0,43.0 1050.0,97.0 896.0,97.0" class="fl-io"/><text x="980" y="70.0" class="ft" text-anchor="middle" dominant-baseline="central">Select project</text><rect x="436.0" y="188.0" width="168" height="54" rx="9" class="fl-proc"/><text x="520" y="215.0" class="ft" text-anchor="middle" dominant-baseline="central">Generate new</text><polygon points="700.0,188.0 854.0,188.0 840.0,242.0 686.0,242.0" class="fl-io"/><text x="770" y="215.0" class="ft" text-anchor="middle" dominant-baseline="central">Fill details</text><rect x="15.0" y="322.0" width="170" height="56" rx="12" class="fl-stage"/><text x="100" y="350.0" class="ft st ws" text-anchor="middle" dominant-baseline="central">Understanding</text><rect x="245.0" y="322.0" width="170" height="56" rx="12" class="fl-stage"/><text x="330" y="350.0" class="ft st ws" text-anchor="middle" dominant-baseline="central">User Persona</text><rect x="475.0" y="322.0" width="170" height="56" rx="12" class="fl-stage"/><text x="560" y="350.0" class="ft st ws" text-anchor="middle" dominant-baseline="central">SWOT Analysis</text><rect x="705.0" y="322.0" width="170" height="56" rx="12" class="fl-stage"/><text x="790" y="350.0" class="ft st ws" text-anchor="middle" dominant-baseline="central">Feature List</text><rect x="935.0" y="322.0" width="170" height="56" rx="12" class="fl-stage"/><text x="1020" y="350.0" class="ft st ws" text-anchor="middle" dominant-baseline="central">Product Roadmap</text><polygon points="22.0,417.0 192.0,417.0 178.0,463.0 8.0,463.0" class="fl-io"/><text x="100" y="432.5" class="ft" text-anchor="middle" dominant-baseline="central">Modify cards: edit,</text><text x="100" y="447.5" class="ft" text-anchor="middle" dominant-baseline="central">delete, refresh</text><polygon points="22.0,479.0 192.0,479.0 178.0,525.0 8.0,525.0" class="fl-io"/><text x="100" y="494.5" class="ft" text-anchor="middle" dominant-baseline="central">Modify a particular</text><text x="100" y="509.5" class="ft" text-anchor="middle" dominant-baseline="central">insight</text><polygon points="22.0,541.0 192.0,541.0 178.0,587.0 8.0,587.0" class="fl-io"/><text x="100" y="556.5" class="ft" text-anchor="middle" dominant-baseline="central">Remove items from one</text><text x="100" y="571.5" class="ft" text-anchor="middle" dominant-baseline="central">insight</text><polygon points="22.0,603.0 192.0,603.0 178.0,649.0 8.0,649.0" class="fl-io"/><text x="100" y="626.0" class="ft" text-anchor="middle" dominant-baseline="central">Regenerate</text><polygon points="252.0,417.0 422.0,417.0 408.0,463.0 238.0,463.0" class="fl-io"/><text x="330" y="432.5" class="ft" text-anchor="middle" dominant-baseline="central">Edit, add and delete</text><text x="330" y="447.5" class="ft" text-anchor="middle" dominant-baseline="central">profile</text><polygon points="252.0,479.0 422.0,479.0 408.0,525.0 238.0,525.0" class="fl-io"/><text x="330" y="502.0" class="ft" text-anchor="middle" dominant-baseline="central">Add new persona manually</text><polygon points="252.0,541.0 422.0,541.0 408.0,587.0 238.0,587.0" class="fl-io"/><text x="330" y="556.5" class="ft" text-anchor="middle" dominant-baseline="central">Persona added</text><text x="330" y="571.5" class="ft" text-anchor="middle" dominant-baseline="central">successfully</text><polygon points="252.0,603.0 422.0,603.0 408.0,649.0 238.0,649.0" class="fl-io"/><text x="330" y="626.0" class="ft" text-anchor="middle" dominant-baseline="central">Regenerate</text><polygon points="482.0,417.0 652.0,417.0 638.0,463.0 468.0,463.0" class="fl-io"/><text x="560" y="432.5" class="ft" text-anchor="middle" dominant-baseline="central">Modify cards: edit,</text><text x="560" y="447.5" class="ft" text-anchor="middle" dominant-baseline="central">refresh, delete</text><polygon points="482.0,479.0 652.0,479.0 638.0,525.0 468.0,525.0" class="fl-io"/><text x="560" y="494.5" class="ft" text-anchor="middle" dominant-baseline="central">Add content: title,</text><text x="560" y="509.5" class="ft" text-anchor="middle" dominant-baseline="central">description, update</text><polygon points="482.0,541.0 652.0,541.0 638.0,587.0 468.0,587.0" class="fl-io"/><text x="560" y="556.5" class="ft" text-anchor="middle" dominant-baseline="central">Dropdown for each</text><text x="560" y="571.5" class="ft" text-anchor="middle" dominant-baseline="central">content</text><polygon points="482.0,603.0 652.0,603.0 638.0,649.0 468.0,649.0" class="fl-io"/><text x="560" y="626.0" class="ft" text-anchor="middle" dominant-baseline="central">Regenerate</text><polygon points="712.0,417.0 882.0,417.0 868.0,463.0 698.0,463.0" class="fl-io"/><text x="790" y="440.0" class="ft" text-anchor="middle" dominant-baseline="central">Add, edit, delete cards</text><polygon points="712.0,479.0 882.0,479.0 868.0,525.0 698.0,525.0" class="fl-io"/><text x="790" y="502.0" class="ft" text-anchor="middle" dominant-baseline="central">Rearrange cards</text><polygon points="712.0,541.0 882.0,541.0 868.0,587.0 698.0,587.0" class="fl-io"/><text x="790" y="564.0" class="ft" text-anchor="middle" dominant-baseline="central">Regenerate</text><polygon points="942.0,417.0 1112.0,417.0 1098.0,463.0 928.0,463.0" class="fl-io"/><text x="1020" y="440.0" class="ft" text-anchor="middle" dominant-baseline="central">Add new task</text><polygon points="942.0,479.0 1112.0,479.0 1098.0,525.0 928.0,525.0" class="fl-io"/><text x="1020" y="502.0" class="ft" text-anchor="middle" dominant-baseline="central">Select date range</text><polygon points="942.0,541.0 1112.0,541.0 1098.0,587.0 928.0,587.0" class="fl-io"/><text x="1020" y="564.0" class="ft" text-anchor="middle" dominant-baseline="central">Timeline or Kanban view</text><polygon points="942.0,603.0 1112.0,603.0 1098.0,649.0 928.0,649.0" class="fl-io"/><text x="1020" y="618.5" class="ft" text-anchor="middle" dominant-baseline="central">View / edit tasks, or</text><text x="1020" y="633.5" class="ft" text-anchor="middle" dominant-baseline="central">regenerate</text><rect x="936.0" y="713.0" width="168" height="54" rx="9" class="fl-proc"/><text x="1020" y="740.0" class="ft" text-anchor="middle" dominant-baseline="central">Analyse summary</text><polygon points="800,690.0 890.0,740 800,790.0 710.0,740" class="fl-dec"/><text x="800" y="732.5" class="ft" text-anchor="middle" dominant-baseline="central">Export to</text><text x="800" y="747.5" class="ft" text-anchor="middle" dominant-baseline="central">Jira?</text><polygon points="490.0,713.0 644.0,713.0 630.0,767.0 476.0,767.0" class="fl-io"/><text x="560" y="740.0" class="ft" text-anchor="middle" dominant-baseline="central">Create Jira epics</text><polygon points="260.0,713.0 414.0,713.0 400.0,767.0 246.0,767.0" class="fl-io"/><text x="330" y="740.0" class="ft" text-anchor="middle" dominant-baseline="central">Confirm create</text><rect x="16.0" y="712.0" width="168" height="56" rx="9" class="fl-proc"/><text x="100" y="732.5" class="ft" text-anchor="middle" dominant-baseline="central">View created epics in</text><text x="100" y="747.5" class="ft" text-anchor="middle" dominant-baseline="central">Jira</text><polygon points="100,850.0 185.0,900 100,950.0 15.0,900" class="fl-dec"/><text x="100" y="900.0" class="ft" text-anchor="middle" dominant-baseline="central">New to Jira?</text><polygon points="260.0,873.0 414.0,873.0 400.0,927.0 246.0,927.0" class="fl-io"/><text x="330" y="900.0" class="ft" text-anchor="middle" dominant-baseline="central">Sign up</text><rect x="476.0" y="873.0" width="168" height="54" rx="9" class="fl-proc"/><text x="560" y="900.0" class="ft" text-anchor="middle" dominant-baseline="central">Redirect to Jira site</text><rect x="725.0" y="872.0" width="150" height="56" rx="28.0" class="fl-end"/><text x="800" y="900.0" class="ft st" text-anchor="middle" dominant-baseline="central">Close</text></svg></div></div>
   </div>
 </section>
 
@@ -636,7 +682,16 @@ const IA=[['Understanding',[['','Problem','Solutions','Value Propositions','Alte
 ['Features List',[['','Must Have','Should Have','Could Have','Won’t Have'],['then','Edit, Delete, Regenerate','Add new features']]],
 ['Project Roadmap',[['','Timeline View','Kanban View','Add Task','Date Range Selection'],['then','Edit or Delete Task','Assign Task for Phase Wise']]],
 ['Project Summary',[['export','Export to Jira','Azure','.CSV','Zip file'],['','Project Plan and insight']]]];
-$('#iaRows').innerHTML=IA.map(([m,rows])=>`<div class="ia-row"><span class="node mod">${m}</span><div class="kids">${rows.map(([s,...n])=>`<div class="line">${s?`<span class="sub">${s} ·</span>`:''}${n.map(x=>x==='→'?'<span class="to">→</span>':`<span class="node">${x}</span>`).join('')}</div>`).join('')}</div></div>`).join('');
+(function(){var C=[['Understanding','1',[['',['Problem','Solutions','Value Propositions','Alternatives','Revenue streams','Cost Structures']],['Then',['Edit, Delete, Save'],'→',['View Details']]]],
+['Personas','2',[['',['4 Different Personas','Pain points','Motivations','Goals','Expectations']],['',['View Detailed']],['Add',['Add personas'],'→',['Filling Details with AI'],'→',['Auto Generate with AI'],'→',['Will be Added']]]],
+['SWOT Analysis','3',[['',['Strengths','Weakness','Opportunities','Threats']],['Then',['Add content','Detailed View']]]],
+['Features List','4',[['',['Must Have','Should Have','Could Have','Won’t Have']],['Then',['Edit, Delete, Regenerate','Add new features']]]],
+['Project Roadmap','5',[['',['Timeline View','Kanban View','Add Task','Date Range Selection']],['Then',['Edit or Delete Task','Assign Task for Phase Wise']]]],
+['Project Summary','6',[['Export to',['Export to Jira','Azure','.CSV','Zip file']],['',['Project Plan and insight']]]]];
+$('#iaCols').innerHTML=C.map(function(c){var g=c[2].map(function(gr){var h='',lab=gr[0],i=1;
+if(gr.length>2){h+='<div class="seq">'+(lab?'<b>'+lab+'</b>':'');for(;i<gr.length;i++){if(gr[i]==='→')h+='<i class="dn"></i>';else h+='<span class="n3">'+gr[i].join(', ')+'</span>'}h+='</div>'}
+else{h+='<div class="grp">'+(lab&&lab!=='Export to'?'<b>'+lab+'</b>':'')+'<ul>'+gr[1].map(function(x){return '<li><span class="n3">'+x+'</span></li>'}).join('')+'</ul></div>'}return h}).join('');
+return '<div class="t-col"><span class="n2"><em>'+c[1]+'</em>'+c[0]+'</span>'+g+'</div>'}).join('')})();
 
 /* user flow */
 const F=[['Understanding',[['Modify Cards: edit, delete, refresh','Modify Particular Insight','Remove things from 1 particular insight'],['Regenerate']]],
@@ -644,7 +699,7 @@ const F=[['Understanding',[['Modify Cards: edit, delete, refresh','Modify Partic
 ['SWOT Analysis',[['Modify cards: edit, refresh, delete','Add new content on each','Title, description and update'],['Drop down for each content'],['Regenerate']]],
 ['Feature List',[['Modify Cards: add, edit, delete, rearrange'],['Regenerate']]],
 ['Product Roadmap',[['Add new task','Date Range Selection'],['Timeline or Kanban View','View Tasks','Edit Tasks Title, Description or regenerate'],['Analyse summary']]]];
-$('#flow').innerHTML=F.map(([s,br],i)=>`<div class="f-stage${i===F.length-1?' last':''}"><span class="fn step">${s}</span><span class="hook"></span><div class="branches">${br.map(b=>`<div class="branch">${b.map((x,j)=>`${j?'<span class="ar">→</span>':''}<span class="fn act">${x}</span>`).join('')}</div>`).join('')}</div></div>`).join('');
+
 
 /* palette */
 const rgb=h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16));

@@ -493,6 +493,7 @@ const VAudio = (() => {
   const PREF_KEY = "venator.audio.v1";
   let pref = { on: true, vol: 0.85 };
   try { const v = JSON.parse(sessionStorage.getItem(PREF_KEY) || "null"); if (v) pref = Object.assign(pref, v); } catch (e) {}
+  pref.on = true;                                           // sound is on by default every visit
   const savePref = () => { try { sessionStorage.setItem(PREF_KEY, JSON.stringify(pref)); } catch (e) {} };
 
   let ctx = null, started = false, unavailable = !AC;
@@ -1139,10 +1140,10 @@ const VAudio = (() => {
   function mount(root) {
     ui = { root, btn: root.querySelector("button"), label: root.querySelector(".snd-l"), vol: root.querySelector("input") };
     const on = (el, ev, fn, opt) => { el.addEventListener(ev, fn, opt); listeners.push([el, ev, fn, opt]); };
-    on(ui.btn, "click", (e) => { e.stopPropagation(); if (pref.on && !started) start(); else toggle(); });
+    on(ui.btn, "click", (e) => { e.stopPropagation(); if (pref.on && (!started || (ctx && ctx.state !== "running"))) start(); else toggle(); });
     on(ui.vol, "input", () => setVolume(ui.vol.value / 100));
     // the first real gesture anywhere starts audio (autoplay rules); scrolling alone cannot
-    const gesture = (e) => { if (ui.root.contains(e.target)) return; if (pref.on && !started) start(); };
+    const gesture = (e) => { if (ui.root.contains(e.target)) return; if (pref.on && (!started || (ctx && ctx.state !== "running"))) start(); };
     ["pointerdown", "keydown", "touchend"].forEach((ev) => on(window, ev, gesture, { capture: true, passive: true }));
     on(document, "visibilitychange", () => {
       if (!ctx || !started) return;
@@ -1150,6 +1151,7 @@ const VAudio = (() => {
     });
     on(window, "pagehide", destroy);
     render();
+    start();                                                  // begin immediately; browsers that block autoplay resume on first gesture
   }
   function destroy() {
     listeners.forEach(([el, ev, fn, opt]) => el.removeEventListener(ev, fn, opt));

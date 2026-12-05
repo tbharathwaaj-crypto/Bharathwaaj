@@ -396,6 +396,7 @@ html{scroll-padding-top:112px}
 .fl-io{fill:#efe9fd;stroke:#9b7fe6;stroke-width:1.6}.fl-dec{fill:#fde9c8;stroke:#f0a44a;stroke-width:2}
 .fl-dot{fill:#6b5bb0}.fl-lb{fill:#fff;stroke:#e2dcf5}.fl-lt{font:700 11px var(--sans);fill:#6b5bb0;text-transform:uppercase;letter-spacing:.04em}
 .fl-legend{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;margin-bottom:22px;font:500 12.5px var(--sans);color:var(--muted)}.lgi{display:inline-flex;align-items:center;gap:8px}
+.sw-key{background:#fff;border:1px solid #e6defa;border-radius:14px;padding:6px 10px;margin:-6px -10px 9px;box-shadow:0 10px 26px -10px rgba(76,40,160,.35),0 2px 6px rgba(76,40,160,.10)}
 </style>
 </head>
 <body>
@@ -712,7 +713,7 @@ const PAL=[['Innov Violet','violet',['#f2ebfd','#d6c2f9','#c3a4f7','#a77bf3','#9
 ['Feedbacks','',[['Info-400','#39a7bd'],['Info-600','#0784a2'],['Warn-400','#e19238'],['Warn-600','#c06c05'],['Error-400','#e35151'],['Error-600','#c82323'],['Success-400','#37ab87'],['Success-600','#059669']]],
 ['Neutrals','grey',['#ededed','#c8c8c8','#aeaeae','#898989','#727272','#4e4e4e','#484848','#383838','#2b2b2b','#212121']]];
 $('#palette').innerHTML=PAL.map(([t,p,arr])=>`<div class="pal"><h4>${t}</h4>${arr.map((x,i)=>{const[n,h]=Array.isArray(x)?x:[`${p}-${S[i]}`,x];const b=cr(h,'#000000'),w=cr(h,'#ffffff');const[r,g,bb]=rgb(h);
- return `<div class="sw-row"><div class="chip-c" data-hex="${h}" style="background:${h}"><div class="ct"><b>● ${b.toFixed(2)} ${gr(b)}</b><b>○ ${w.toFixed(2)} ${gr(w)}</b></div></div><div class="t"><b>${n}</b><span>${h}</span><br><span>rgb(${r}, ${g}, ${bb})</span></div></div>`}).join('')}</div>`).join('');
+ return `<div class="sw-row${(n==='violet-500'||n==='blue-500')?' sw-key':''}"><div class="chip-c" data-hex="${h}" style="background:${h}"><div class="ct"><b>● ${b.toFixed(2)} ${gr(b)}</b><b>○ ${w.toFixed(2)} ${gr(w)}</b></div></div><div class="t"><b>${n}</b><span>${h}</span><br><span>rgb(${r}, ${g}, ${bb})</span></div></div>`}).join('')}</div>`).join('');
 document.querySelectorAll('.chip-c').forEach(c=>c.onclick=()=>{navigator.clipboard?.writeText(c.dataset.hex).catch(()=>{});const t=$('#copied');t.textContent='Copied '+c.dataset.hex;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),1400)});
 
 /* screens */

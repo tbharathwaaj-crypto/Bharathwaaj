@@ -342,6 +342,10 @@ nav.scrolled .nav-in{background:rgba(255,255,255,.82);box-shadow:0 10px 34px -12
 html{scroll-padding-top:112px}
 .hero{padding-top:150px}
 @media (max-width:600px){nav{top:14px;padding:0 16px}.nav-in{height:56px}}
+
+/* gradient stroke around Startwise row */
+.table-wrap{position:relative}
+.us-ring{position:absolute;pointer-events:none;z-index:2;padding:2px;border-radius:0 0 var(--r-lg) var(--r-lg);background:linear-gradient(90deg,#7c3aed,#4f6bff 55%,#22d3ee);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 </style>
 </head>
 <body>
@@ -693,6 +697,11 @@ const links=[...document.querySelectorAll('.nav-links a')];const secs=links.map(
 function onScroll(){const y=scrollY;$('#nav').classList.toggle('scrolled',y>30);const h=document.documentElement.scrollHeight-innerHeight;$('#progress').style.width=(y/h*100)+'%';
  let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<140)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur))}
 addEventListener('scroll',onScroll,{passive:true});onScroll();
+</script>
+<script>
+(function(){function ring(){var t=document.querySelector('table.comp'),r=t&&t.querySelector('tr.us');if(!r)return;var w=t.parentNode,e=w.querySelector('.us-ring');if(!e){e=document.createElement('div');e.className='us-ring';w.appendChild(e)}
+e.style.left=t.offsetLeft+'px';e.style.top=(t.offsetTop+r.offsetTop)+'px';e.style.width=t.offsetWidth+'px';e.style.height=r.offsetHeight+'px'}
+window.addEventListener('load',ring);window.addEventListener('resize',ring);if(window.ResizeObserver){var t=document.querySelector('table.comp');if(t)new ResizeObserver(ring).observe(t)}document.fonts&&document.fonts.ready.then(ring);ring()})();
 </script>
 </body>
 </html>

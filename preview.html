@@ -67,7 +67,7 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
   --paper:#f6f6f4;--white:#fff;--ink:#1d1d1f;--muted:#6e6e73;--line:#ebeae6;--soft:#fff;
   --coral:#ff6a3d;--blue:#5b6cff;
   --display:"Poppins",system-ui,sans-serif;--body:"Poppins",system-ui,sans-serif;--serif:"Poppins",system-ui,sans-serif;
-  --r-lg:28px;--r-md:20px;--r-sm:14px;
+  --r-lg:16px;--r-md:14px;--r-sm:12px;--card-border:1px solid #ebeae6;
   --shadow:0 1px 2px rgba(20,20,30,.04),0 10px 30px -12px rgba(20,20,30,.10);
   --shadow-hover:0 2px 4px rgba(20,20,30,.05),0 22px 44px -18px rgba(20,20,30,.18);
   --ease:cubic-bezier(.22,.8,.24,1);
@@ -83,7 +83,7 @@ html,body{background:var(--paper)}
 
 /* ---------- header: floating glass pill ---------- */
 #root .site-header{position:sticky;top:12px;height:auto;background:transparent;border:0;padding:0;margin-top:12px;z-index:40}
-#root .header-inner{height:60px;padding:0 8px 0 10px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:saturate(1.6) blur(18px);backdrop-filter:saturate(1.6) blur(18px);border:1px solid rgba(0,0,0,.05);border-radius:999px;box-shadow:var(--shadow)}
+#root .header-inner{height:60px;padding:0 8px 0 10px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:saturate(1.6) blur(18px);backdrop-filter:saturate(1.6) blur(18px);border:1px solid rgba(0,0,0,.06);border-radius:999px;box-shadow:none}
 #root .wordmark{text-transform:none;gap:10px}
 #root .wordmark-monogram{border-radius:12px;font-weight:600}
 #root .wordmark-name{font-weight:500;letter-spacing:0;font-size:12px;line-height:1.2}
@@ -101,7 +101,7 @@ html,body{background:var(--paper)}
 #root .hero-intro-name{font-size:16px;font-weight:400}
 #root .hero .hero-intro,#root .hero .hero-intro p{font-size:17px!important;line-height:1.75;font-weight:300;color:var(--muted)}
 #root .hero-collage-backdrop{display:none}
-#root .hero-photo-main{transform:none;box-shadow:var(--shadow-hover);border-radius:var(--r-lg);overflow:hidden;background:#e9e7e2;right:6%;top:6%;width:80%;height:80%}
+#root .hero-photo-main{transform:none;box-shadow:none;border-radius:var(--r-lg);overflow:hidden;background:#e9e7e2;right:6%;top:6%;width:80%;height:80%}
 #root .hero-photo-main img{filter:none;height:100%}
 #root .hero-photo-main figcaption{position:absolute;left:14px;bottom:14px;height:30px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:11px;font-weight:500;letter-spacing:0}
 #root .hero-bottomline{border-top:0;font-size:11px;letter-spacing:.02em;text-transform:none;color:#9a9a9f}
@@ -119,15 +119,15 @@ html,body{background:var(--paper)}
 /* ---------- experience cards ---------- */
 #root .exp-cell-2,#root .exp-cell-3,#root .exp-cell-4{padding-top:0}
 #root .exp-grid{padding:0 0 40px}
-#root .exp-card{border:0;background:var(--white);border-radius:var(--r-lg);box-shadow:var(--shadow)}
-#root .exp-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+#root .exp-card{border:var(--card-border);background:var(--white);border-radius:var(--r-lg);box-shadow:none}
+#root .exp-card:hover{border-color:#dcdad5}
 #root .exp-logo-wrap{height:36px}
 #root .exp-company{font-weight:500;font-size:11px;letter-spacing:.06em;color:#9a9a9f}
 #root .exp-role{font-weight:500;font-size:clamp(20px,1.7vw,26px);line-height:1.2;letter-spacing:-.02em}
 #root .exp-period{font-size:13px;color:var(--muted)}
 #root .exp-duration{display:inline-block;align-self:flex-start;margin-top:8px;padding:4px 10px;border-radius:999px;background:#fff1eb;color:#d9531f;font-weight:500;font-size:12px}
 #root .exp-tag{background:#f4f4f2;font-size:12px;padding:7px 12px;color:#3a3a3c}
-#root .experience-journey-card,#root .experience-mobile-card{border:0;border-radius:var(--r-lg);background:var(--white);box-shadow:var(--shadow)}
+#root .experience-journey-card,#root .experience-mobile-card{border:var(--card-border);border-radius:var(--r-lg);background:var(--white);box-shadow:none}
 #root .experience-journey-card h3,#root .experience-mobile-card h3{font-weight:600;letter-spacing:-.02em}
 #root .experience-journey-company{font-weight:500;letter-spacing:.06em}
 #root .experience-sticky-head{background:transparent}
@@ -146,24 +146,24 @@ html,body{background:var(--paper)}
 #root .project-client .project-copy>p{font-size:13px!important}
 
 /* ---------- approach ---------- */
-#root .about-image-frame{transform:none;padding:0;border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow-hover);background:#eee}
+#root .about-image-frame{transform:none;padding:0;border-radius:var(--r-lg);overflow:hidden;box-shadow:none;background:#eee}
 #root .about-image-frame img{filter:none}
-#root .about-image-note{transform:none;border-radius:var(--r-md);background:var(--white);color:var(--ink);box-shadow:var(--shadow-hover);top:8%;right:2%}
+#root .about-image-note{transform:none;border-radius:var(--r-md);background:var(--white);color:var(--ink);box-shadow:none;border:var(--card-border);top:8%;right:2%}
 #root .about-image-note span{font-size:10px;letter-spacing:.06em;color:#9a9a9f}
 #root .about-image-note span+span{font:600 20px/1.2 "Poppins",sans-serif;color:var(--coral);letter-spacing:-.02em;font-style:normal}
 #root .about-mark{display:none}
 #root .about-copy .about-lead{font:500 clamp(20px,2vw,28px)/1.35 "Poppins",sans-serif;font-style:normal;letter-spacing:-.02em;color:var(--ink)}
-#root .belief-note{border:0;background:var(--white);border-radius:var(--r-md);padding:22px 24px;box-shadow:var(--shadow)}
+#root .belief-note{border:var(--card-border);background:var(--white);border-radius:var(--r-md);padding:22px 24px;box-shadow:none}
 #root .belief-note h3{font-weight:500;font-size:20px;letter-spacing:-.02em}
 #root .belief-number{font-weight:500;letter-spacing:.06em;font-size:10px}
 #root .motivation-strip{border:0;gap:16px;padding:0}
-#root .motivation-item{border:0;background:var(--white);border-radius:var(--r-md);padding:22px 24px;box-shadow:var(--shadow)}
+#root .motivation-item{border:var(--card-border);background:var(--white);border-radius:var(--r-md);padding:22px 24px;box-shadow:none}
 #root .motivation-item h3{font-weight:500;font-size:16px}
 #root .motivation-item>span{font-weight:500}
 #root .motivation-heading .mini-kicker{font-weight:500}
 
 /* ---------- capabilities & tools ---------- */
-#root .capability-panel,#root .tools-panel{border:0;background:var(--white);border-radius:var(--r-lg);padding:28px;box-shadow:var(--shadow)}
+#root .capability-panel,#root .tools-panel{border:var(--card-border);background:var(--white);border-radius:var(--r-lg);padding:28px;box-shadow:none}
 #root .capability-chip,#root .tool-chip{border:0;border-radius:999px;background:#f4f4f2;color:#3a3a3c;font-size:13px;min-height:38px;padding:0 15px}
 #root .capability-chip:hover,#root .tool-chip:hover{background:#ecebe8}
 #root .capability-description{border-top:0;min-height:0;margin-top:18px;padding-top:0}
@@ -174,14 +174,15 @@ html,body{background:var(--paper)}
 #root .journal-entry:hover{background:var(--white);box-shadow:var(--shadow)}
 #root .journal-entry h3{font-weight:500;font-size:16px;letter-spacing:-.015em}
 #root .journal-entry-index{font-weight:500;font-size:12px}
-#root .journal-thumb{border:0;border-radius:12px}
-#root .journal-feature{transform:none;background:var(--white);border-radius:var(--r-lg);padding:14px;box-shadow:var(--shadow-hover)}
-#root .journal-feature>img{border-radius:18px}
+#root .journal-thumb{border:0;border-radius:8px}
+#root .journal-feature{transform:none;background:var(--white);border-radius:var(--r-lg);padding:12px;box-shadow:none;border:var(--card-border)}
+#root .journal-feature>img{border-radius:10px}
 #root .journal-link{border:0;padding:6px 12px;border-radius:999px;background:#fff1eb;color:#d9531f;font:500 12px/1 "Poppins",sans-serif}
 
 /* ---------- contact & footer ---------- */
 #root .contact-placeholders{border-top:0;padding:0;margin-top:32px;gap:10px}
 #root .contact-placeholders span,#root .contact-placeholders a{border:0;border-radius:999px;background:var(--white);box-shadow:var(--shadow);padding:12px 18px;font-size:13px;font-weight:500;color:var(--ink)}
+#root .contact-placeholders span{box-shadow:none;border:var(--card-border)}
 #root .contact-placeholders a:hover{box-shadow:var(--shadow-hover);transform:translateY(-2px)}
 #root .contact-placeholders small{font-size:12px}
 #root .site-footer{border-top:0;font-size:12px;min-height:90px}
@@ -191,7 +192,7 @@ html,body{background:var(--paper)}
 @media (max-width:900px){
   #root .site-header{top:8px;margin-top:8px}
   #root .header-inner{width:calc(100% - 24px);height:56px}
-  #root .primary-nav{top:66px;left:12px;right:12px;border:0;border-radius:var(--r-lg);background:rgba(255,255,255,.96);box-shadow:var(--shadow-hover);padding:10px}
+  #root .primary-nav{top:66px;left:12px;right:12px;border:var(--card-border);border-radius:var(--r-lg);background:rgba(255,255,255,.96);box-shadow:var(--shadow-hover);padding:10px}
   #root .primary-nav a{border-bottom:0;min-height:44px;font-size:15px}
   #root .experience-3d{padding:11px 14px;font-size:11px}
   #root .menu-toggle{border:0;border-radius:50%;background:rgba(0,0,0,.05)}

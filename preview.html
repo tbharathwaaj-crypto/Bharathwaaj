@@ -205,6 +205,13 @@ html,body{background:var(--paper)}
   #root .capability-panel,#root .tools-panel{padding:20px}
   #root .motivation-strip{gap:10px}
 }
+
+/* professional (client) projects are not clickable: no hover effects */
+#root .project-client,#root .project-client *{cursor:default}
+#root .project-client:hover .project-visual{transform:none;box-shadow:none}
+#root .project-client:hover .project-cover-image,#root .project-client:hover .project-logo-image{transform:none}
+#root .project-client:hover .project-arrow{transform:none}
+#root .project-client:hover .project-open{transform:none;background:rgba(255,255,255,.9);color:inherit}
 </style>
     <div id="root"></div>
   <script id="threed-src" type="text/plain"><!DOCTYPE html>

@@ -61,6 +61,157 @@ Please change the parent <Route path="${e}"> to <Route path="${e===`/`?`*`:`${e}
 </style>
   </head>
   <body>
+    <style id="soft-theme">/* ===== Soft minimal theme (static site only; 3D lives in its own iframe) ===== */
+:root{
+  --paper:#f6f6f4;--white:#fff;--ink:#1d1d1f;--muted:#6e6e73;--line:#ebeae6;--soft:#fff;
+  --coral:#ff6a3d;--blue:#5b6cff;
+  --display:"Poppins",system-ui,sans-serif;--body:"Poppins",system-ui,sans-serif;--serif:"Poppins",system-ui,sans-serif;
+  --r-lg:8px;--r-md:8px;--r-sm:8px;--card-border:1px solid #ebeae6;
+  --shadow:0 1px 2px rgba(20,20,30,.04),0 10px 30px -12px rgba(20,20,30,.10);
+  --shadow-hover:0 2px 4px rgba(20,20,30,.05),0 22px 44px -18px rgba(20,20,30,.18);
+  --ease:cubic-bezier(.22,.8,.24,1);
+  --header-height:84px;
+}
+html,body{background:var(--paper)}
+#root,#root *{font-family:"Poppins",system-ui,sans-serif}
+#root{color:var(--ink);-webkit-font-smoothing:antialiased}
+#root a,#root button,#root .exp-card,#root .project-visual,#root .journal-entry,#root .capability-chip,#root .tool-chip{transition:all .45s var(--ease)}
+
+/* ---------- body copy scale ---------- */
+#root p:not(.about-lead){font-size:14px!important;line-height:1.75;color:var(--muted)}
+
+/* ---------- header: floating glass pill ---------- */
+#root .site-header{position:sticky;top:12px;height:auto;background:transparent;border:0;padding:0;margin-top:12px;z-index:40}
+#root .header-inner{height:60px;padding:0 8px 0 10px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:saturate(1.6) blur(18px);backdrop-filter:saturate(1.6) blur(18px);border:1px solid rgba(0,0,0,.06);border-radius:999px;box-shadow:none}
+#root .wordmark{text-transform:none;gap:10px}
+#root .wordmark-monogram{border-radius:12px;font-weight:600}
+#root .wordmark-name{font-weight:500;letter-spacing:0;font-size:12px;line-height:1.2}
+#root .primary-nav{gap:4px}
+#root .primary-nav a{height:38px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:400;color:var(--muted)}
+#root .primary-nav a:after{display:none}
+#root .primary-nav a:hover{color:var(--ink);background:rgba(0,0,0,.04)}
+#root .primary-nav a.active{color:var(--ink);background:rgba(0,0,0,.06);font-weight:500}
+#root .experience-3d{border:0;border-radius:999px;background:var(--ink);font:500 12px/1 "Poppins",sans-serif;letter-spacing:0;text-transform:none;padding:13px 20px}
+#root .experience-3d:hover{background:var(--coral)}
+
+/* ---------- hero ---------- */
+#root .hero h1{font-weight:500;font-size:clamp(42px,4.8vw,72px);line-height:1.04;letter-spacing:-.035em}
+#root .hero h1 em,#root h2 em{font-weight:500;line-height:inherit;letter-spacing:inherit;font-style:normal}
+#root .hero-intro-name{font-size:16px;font-weight:400}
+#root .hero .hero-intro,#root .hero .hero-intro p{font-size:17px!important;line-height:1.75;font-weight:300;color:var(--muted)}
+#root .hero-collage-backdrop{display:none}
+#root .hero-photo-main{transform:none;box-shadow:none;border-radius:var(--r-lg);overflow:hidden;background:#e9e7e2;right:6%;top:6%;width:80%;height:80%}
+#root .hero-photo-main img{filter:none;height:100%}
+#root .hero-photo-main figcaption{position:absolute;left:14px;bottom:14px;height:30px;padding:0 14px;border-radius:999px;background:rgba(255,255,255,.85);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);font-size:11px;font-weight:500;letter-spacing:0}
+#root .hero-bottomline{border-top:0;font-size:11px;letter-spacing:.02em;text-transform:none;color:#9a9a9f}
+#root .button{border-radius:999px;min-height:48px;padding:0 22px;font-size:13px;font-weight:500;gap:12px}
+#root .button-outline{border:0;background:var(--white);box-shadow:var(--shadow)}
+#root .button-outline:hover{background:var(--white);box-shadow:var(--shadow-hover)}
+#root .link-placeholder{border:0;padding:10px 18px;border-radius:999px;background:var(--white);box-shadow:var(--shadow);font-size:13px;font-weight:500}
+#root .link-placeholder small{font-size:11px;display:inline;margin-left:6px}
+
+/* ---------- section headings ---------- */
+#root .section-marker,#root .mini-kicker,#root .panel-label{font:500 12px/1.4 "Poppins",sans-serif;letter-spacing:0;text-transform:none;color:#9a9a9f}
+#root .section-heading h2,#root .about-copy h2,#root .experience-headline h2,#root .journal-heading h2,#root .contact-topline h2{font-weight:500;font-size:clamp(28px,3vw,44px);line-height:1.1;letter-spacing:-.03em}
+#root .work-section,#root .about-section,#root .capabilities-section,#root .experience-section,#root .journal-section,#root .contact-section{padding-top:clamp(90px,10vw,140px)}
+
+/* ---------- experience cards ---------- */
+#root .exp-cell-2,#root .exp-cell-3,#root .exp-cell-4{padding-top:0}
+#root .exp-grid{padding:0 0 40px}
+#root .exp-card{border:var(--card-border);background:var(--white);border-radius:var(--r-lg);box-shadow:none}
+#root .exp-card:hover{border-color:#dcdad5}
+#root .exp-logo-wrap{height:36px}
+#root .exp-company{font-weight:500;font-size:11px;letter-spacing:.06em;color:#9a9a9f}
+#root .exp-role{font-weight:500;font-size:clamp(20px,1.7vw,26px);line-height:1.2;letter-spacing:-.02em}
+#root .exp-period{font-size:13px;color:var(--muted)}
+#root .exp-duration{display:inline-block;align-self:flex-start;margin-top:8px;padding:4px 10px;border-radius:999px;background:#fff1eb;color:#d9531f;font-weight:500;font-size:12px}
+#root .exp-tag{background:#f4f4f2;font-size:12px;padding:7px 12px;color:#3a3a3c}
+#root .experience-journey-card,#root .experience-mobile-card{border:var(--card-border);border-radius:var(--r-lg);background:var(--white);box-shadow:none}
+#root .experience-journey-card h3,#root .experience-mobile-card h3{font-weight:600;letter-spacing:-.02em}
+#root .experience-journey-company{font-weight:500;letter-spacing:.06em}
+#root .experience-sticky-head{background:transparent}
+
+/* ---------- projects ---------- */
+#root .project-visual{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow)}
+#root .project-tile:hover .project-visual{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+#root .project-open{border-radius:50%;width:40px;height:40px;background:rgba(255,255,255,.9);bottom:16px;right:16px}
+#root .project-copy{padding-top:20px}
+#root .project-meta{font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:none;color:#9a9a9f}
+#root .project-title-line h3{font-weight:500;font-size:clamp(20px,1.9vw,28px);letter-spacing:-.025em;line-height:1.2}
+#root .professional-work{border-top:0;margin-top:120px;padding-top:0}
+#root .professional-heading h3{font-weight:500;font-size:clamp(26px,2.6vw,38px);letter-spacing:-.03em;line-height:1.1}
+#root .project-client .project-visual{border-radius:var(--r-md);box-shadow:none}
+#root .project-client .project-title-line h3{font-size:18px}
+#root .project-client .project-copy>p{font-size:13px!important}
+
+/* ---------- approach ---------- */
+#root .about-image-frame{transform:none;padding:0;border-radius:var(--r-lg);overflow:hidden;box-shadow:none;background:#eee}
+#root .about-image-frame img{filter:none}
+#root .about-image-note{transform:none;border-radius:var(--r-md);background:var(--white);color:var(--ink);box-shadow:none;border:var(--card-border);top:8%;right:2%}
+#root .about-image-note span{font-size:10px;letter-spacing:.06em;color:#9a9a9f}
+#root .about-image-note span+span{font:600 20px/1.2 "Poppins",sans-serif;color:var(--coral);letter-spacing:-.02em;font-style:normal}
+#root .about-mark{display:none}
+#root .about-copy .about-lead{font:500 clamp(20px,2vw,28px)/1.35 "Poppins",sans-serif;font-style:normal;letter-spacing:-.02em;color:var(--ink)}
+#root .belief-note{border:var(--card-border);background:var(--white);border-radius:var(--r-md);padding:22px 24px;box-shadow:none}
+#root .belief-note h3{font-weight:500;font-size:20px;letter-spacing:-.02em}
+#root .belief-number{font-weight:500;letter-spacing:.06em;font-size:10px}
+#root .motivation-strip{border:0;gap:16px;padding:0}
+#root .motivation-item{border:var(--card-border);background:var(--white);border-radius:var(--r-md);padding:22px 24px;box-shadow:none}
+#root .motivation-item h3{font-weight:500;font-size:16px}
+#root .motivation-item>span{font-weight:500}
+#root .motivation-heading .mini-kicker{font-weight:500}
+
+/* ---------- capabilities & tools ---------- */
+#root .capability-panel,#root .tools-panel{border:var(--card-border);background:var(--white);border-radius:var(--r-lg);padding:28px;box-shadow:none}
+#root .capability-chip,#root .tool-chip{border:0;border-radius:999px;background:#f4f4f2;color:#3a3a3c;font-size:13px;min-height:38px;padding:0 15px}
+#root .capability-chip:hover,#root .tool-chip:hover{background:#ecebe8}
+#root .capability-description{border-top:0;min-height:0;margin-top:18px;padding-top:0}
+
+/* ---------- journal ---------- */
+#root .journal-list{border:0;display:grid;gap:6px}
+#root .journal-entry{border:0;border-radius:var(--r-md);padding:18px 18px;align-items:center}
+#root .journal-entry:hover{background:var(--white);box-shadow:var(--shadow)}
+#root .journal-entry h3{font-weight:500;font-size:16px;letter-spacing:-.015em}
+#root .journal-entry-index{font-weight:500;font-size:12px}
+#root .journal-thumb{border:0;border-radius:6px}
+#root .journal-feature{transform:none;background:var(--white);border-radius:var(--r-lg);padding:12px;box-shadow:none;border:var(--card-border)}
+#root .journal-feature>img{border-radius:6px}
+#root .journal-link{border:0;padding:6px 12px;border-radius:999px;background:#fff1eb;color:#d9531f;font:500 12px/1 "Poppins",sans-serif}
+
+/* ---------- contact & footer ---------- */
+#root .contact-placeholders{border-top:0;padding:0;margin-top:32px;gap:10px}
+#root .contact-placeholders span,#root .contact-placeholders a{border:0;border-radius:999px;background:var(--white);box-shadow:var(--shadow);padding:12px 18px;font-size:13px;font-weight:500;color:var(--ink)}
+#root .contact-placeholders span{box-shadow:none;border:var(--card-border)}
+#root .contact-placeholders a:hover{box-shadow:var(--shadow-hover);transform:translateY(-2px)}
+#root .contact-placeholders small{font-size:12px}
+#root .site-footer{border-top:0;font-size:12px;min-height:90px}
+#root .footer-wordmark .wordmark-monogram{border-radius:9px}
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  #root .site-header{top:8px;margin-top:8px}
+  #root .header-inner{width:calc(100% - 24px);height:56px}
+  #root .primary-nav{top:66px;left:12px;right:12px;border:var(--card-border);border-radius:var(--r-lg);background:rgba(255,255,255,.96);box-shadow:var(--shadow-hover);padding:10px}
+  #root .primary-nav a{border-bottom:0;min-height:44px;font-size:15px}
+  #root .experience-3d{padding:11px 14px;font-size:11px}
+  #root .menu-toggle{border:0;border-radius:50%;background:rgba(0,0,0,.05)}
+  #root .exp-grid{row-gap:16px}
+}
+@media (max-width:600px){
+  #root p:not(.about-lead){font-size:13px!important}
+  #root .hero .hero-intro,#root .hero .hero-intro p{font-size:15px!important}
+  #root .hero h1{font-size:clamp(36px,10vw,48px)}
+  #root .capability-panel,#root .tools-panel{padding:20px}
+  #root .motivation-strip{gap:10px}
+}
+
+/* professional (client) projects are not clickable: no hover effects */
+#root .project-client,#root .project-client *{cursor:default}
+#root .project-client:hover .project-visual{transform:none;box-shadow:none}
+#root .project-client:hover .project-cover-image,#root .project-client:hover .project-logo-image{transform:none}
+#root .project-client:hover .project-arrow{transform:none}
+#root .project-client:hover .project-open{transform:none;background:rgba(255,255,255,.9);color:inherit}
+</style>
     <div id="root"></div>
   <script id="threed-src" type="text/plain"><!DOCTYPE html>
 <html lang="en">
